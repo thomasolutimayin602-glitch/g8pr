@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>义务教育教科书 日语 八年级 全一册 - PDF 第 1 页</title>
-  <style>
+  <style>.pdf-char{font-family:"Yu Mincho","Hiragino Mincho ProN","Songti SC","Noto Serif CJK JP",serif;}
     * { box-sizing: border-box; }
     :root {
       --page-w: 521.575;
@@ -83,6 +83,11 @@
       inset: 0;
       pointer-events: none;
     }
+    /* When a vocab box overlaps a sentence (e.g. a keyword that also starts a
+       sentence), make the sentence the top-most click target so the whole
+       sentence plays; the vocab keeps its own non-overlapping area. */
+    .point-hotspot.vocab { z-index: 1; }
+    .point-hotspot.sentence { z-index: 2; }
     .hit {
       position: absolute;
       background: transparent;
@@ -115,6 +120,14 @@
       background: #e00000;
       box-shadow: 0 0 10px rgba(224, 0, 0, 0.6);
       animation: pulse 1.2s infinite alternate;
+    }
+    .tape-btn.sub {
+      width: 16px;
+      height: 16px;
+      background: #c85300;
+    }
+    .tape-btn.sub.active {
+      background: #e00000;
     }
     @keyframes pulse {
       0% { transform: scale(1); }
@@ -276,31 +289,31 @@
         <div class="page-native" id="page-native">
           <canvas class="page-canvas" id="page-canvas" aria-hidden="true"></canvas>
           <div class="text-layer" aria-hidden="true">
-            <span id="c00001" class="pdf-char" style='left:282.045px;top:41.352px;width:14.000px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>义</span>
-<span id="c00002" class="pdf-char" style='left:296.045px;top:41.352px;width:7.168px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'> </span>
-<span id="c00003" class="pdf-char" style='left:303.213px;top:41.352px;width:7.207px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'> </span>
-<span id="c00004" class="pdf-char" style='left:310.420px;top:41.352px;width:14.000px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>务</span>
-<span id="c00005" class="pdf-char" style='left:324.420px;top:41.352px;width:7.168px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'> </span>
-<span id="c00006" class="pdf-char" style='left:331.588px;top:41.352px;width:7.207px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'> </span>
-<span id="c00007" class="pdf-char" style='left:338.795px;top:41.352px;width:14.000px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>教</span>
-<span id="c00008" class="pdf-char" style='left:352.795px;top:41.352px;width:7.168px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'> </span>
-<span id="c00009" class="pdf-char" style='left:359.963px;top:41.352px;width:7.207px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'> </span>
-<span id="c00010" class="pdf-char" style='left:367.170px;top:41.352px;width:14.000px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>育</span>
-<span id="c00011" class="pdf-char" style='left:381.170px;top:41.352px;width:7.168px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'> </span>
-<span id="c00012" class="pdf-char" style='left:388.338px;top:41.352px;width:7.207px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'> </span>
-<span id="c00013" class="pdf-char" style='left:395.546px;top:41.352px;width:14.000px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>教</span>
-<span id="c00014" class="pdf-char" style='left:409.546px;top:41.352px;width:7.168px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'> </span>
-<span id="c00015" class="pdf-char" style='left:416.714px;top:41.352px;width:7.209px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'> </span>
-<span id="c00016" class="pdf-char" style='left:423.922px;top:41.352px;width:14.000px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>科</span>
-<span id="c00017" class="pdf-char" style='left:437.922px;top:41.352px;width:7.168px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'> </span>
-<span id="c00018" class="pdf-char" style='left:445.090px;top:41.352px;width:7.206px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'> </span>
-<span id="c00019" class="pdf-char" style='left:452.296px;top:41.352px;width:14.000px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>书</span>
-<span id="c00020" class="pdf-char" style='left:380.937px;top:136.026px;width:28.000px;height:34.132px;font-size:28.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>八</span>
-<span id="c00021" class="pdf-char" style='left:409.777px;top:136.026px;width:28.000px;height:34.132px;font-size:28.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>年</span>
-<span id="c00022" class="pdf-char" style='left:438.617px;top:136.026px;width:28.000px;height:34.132px;font-size:28.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>级</span>
-<span id="c00023" class="pdf-char" style='left:395.427px;top:179.015px;width:18.900px;height:23.039px;font-size:18.900px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>全</span>
-<span id="c00024" class="pdf-char" style='left:414.327px;top:179.015px;width:18.900px;height:23.039px;font-size:18.900px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>一</span>
-<span id="c00025" class="pdf-char" style='left:433.227px;top:179.015px;width:18.900px;height:23.039px;font-size:18.900px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>册</span>
+            <span id="c00001" class="pdf-char" style='left:282.045px;top:41.352px;width:14.000px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;;'>义</span>
+<span id="c00002" class="pdf-char" style='left:296.045px;top:41.352px;width:7.168px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;;'> </span>
+<span id="c00003" class="pdf-char" style='left:303.213px;top:41.352px;width:7.207px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;;'> </span>
+<span id="c00004" class="pdf-char" style='left:310.420px;top:41.352px;width:14.000px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;;'>务</span>
+<span id="c00005" class="pdf-char" style='left:324.420px;top:41.352px;width:7.168px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;;'> </span>
+<span id="c00006" class="pdf-char" style='left:331.588px;top:41.352px;width:7.207px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;;'> </span>
+<span id="c00007" class="pdf-char" style='left:338.795px;top:41.352px;width:14.000px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;;'>教</span>
+<span id="c00008" class="pdf-char" style='left:352.795px;top:41.352px;width:7.168px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;;'> </span>
+<span id="c00009" class="pdf-char" style='left:359.963px;top:41.352px;width:7.207px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;;'> </span>
+<span id="c00010" class="pdf-char" style='left:367.170px;top:41.352px;width:14.000px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;;'>育</span>
+<span id="c00011" class="pdf-char" style='left:381.170px;top:41.352px;width:7.168px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;;'> </span>
+<span id="c00012" class="pdf-char" style='left:388.338px;top:41.352px;width:7.207px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;;'> </span>
+<span id="c00013" class="pdf-char" style='left:395.546px;top:41.352px;width:14.000px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;;'>教</span>
+<span id="c00014" class="pdf-char" style='left:409.546px;top:41.352px;width:7.168px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;;'> </span>
+<span id="c00015" class="pdf-char" style='left:416.714px;top:41.352px;width:7.209px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;;'> </span>
+<span id="c00016" class="pdf-char" style='left:423.922px;top:41.352px;width:14.000px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;;'>科</span>
+<span id="c00017" class="pdf-char" style='left:437.922px;top:41.352px;width:7.168px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;;'> </span>
+<span id="c00018" class="pdf-char" style='left:445.090px;top:41.352px;width:7.206px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;;'> </span>
+<span id="c00019" class="pdf-char" style='left:452.296px;top:41.352px;width:14.000px;height:17.066px;font-size:14.000px;color:#231f20;opacity:1.000;;'>书</span>
+<span id="c00020" class="pdf-char" style='left:380.937px;top:136.026px;width:28.000px;height:34.132px;font-size:28.000px;color:#231f20;opacity:1.000;;'>八</span>
+<span id="c00021" class="pdf-char" style='left:409.777px;top:136.026px;width:28.000px;height:34.132px;font-size:28.000px;color:#231f20;opacity:1.000;;'>年</span>
+<span id="c00022" class="pdf-char" style='left:438.617px;top:136.026px;width:28.000px;height:34.132px;font-size:28.000px;color:#231f20;opacity:1.000;;'>级</span>
+<span id="c00023" class="pdf-char" style='left:395.427px;top:179.015px;width:18.900px;height:23.039px;font-size:18.900px;color:#231f20;opacity:1.000;;'>全</span>
+<span id="c00024" class="pdf-char" style='left:414.327px;top:179.015px;width:18.900px;height:23.039px;font-size:18.900px;color:#231f20;opacity:1.000;;'>一</span>
+<span id="c00025" class="pdf-char" style='left:433.227px;top:179.015px;width:18.900px;height:23.039px;font-size:18.900px;color:#231f20;opacity:1.000;;'>册</span>
           </div>
           <div class="overlay" aria-label="pointread click layer">
             

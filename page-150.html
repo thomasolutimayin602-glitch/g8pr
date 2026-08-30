@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>义务教育教科书 日语 八年级 全一册 - PDF 第 150 页</title>
-  <style>
+  <style>.pdf-char{font-family:"Yu Mincho","Hiragino Mincho ProN","Songti SC","Noto Serif CJK JP",serif;}
     * { box-sizing: border-box; }
     :root {
       --page-w: 521.575;
@@ -83,6 +83,11 @@
       inset: 0;
       pointer-events: none;
     }
+    /* When a vocab box overlaps a sentence (e.g. a keyword that also starts a
+       sentence), make the sentence the top-most click target so the whole
+       sentence plays; the vocab keeps its own non-overlapping area. */
+    .point-hotspot.vocab { z-index: 1; }
+    .point-hotspot.sentence { z-index: 2; }
     .hit {
       position: absolute;
       background: transparent;
@@ -115,6 +120,14 @@
       background: #e00000;
       box-shadow: 0 0 10px rgba(224, 0, 0, 0.6);
       animation: pulse 1.2s infinite alternate;
+    }
+    .tape-btn.sub {
+      width: 16px;
+      height: 16px;
+      background: #c85300;
+    }
+    .tape-btn.sub.active {
+      background: #e00000;
     }
     @keyframes pulse {
       0% { transform: scale(1); }
@@ -276,27 +289,27 @@
         <div class="page-native" id="page-native">
           <canvas class="page-canvas" id="page-canvas" aria-hidden="true"></canvas>
           <div class="text-layer" aria-hidden="true">
-            <span id="c00001" class="pdf-char" style='left:405.705px;top:680.192px;width:9.000px;height:10.584px;font-size:9.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>单</span>
-<span id="c00002" class="pdf-char" style='left:414.705px;top:680.192px;width:9.000px;height:10.584px;font-size:9.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>元</span>
-<span id="c00003" class="pdf-char" style='left:423.705px;top:680.192px;width:9.000px;height:10.584px;font-size:9.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>小</span>
-<span id="c00004" class="pdf-char" style='left:432.705px;top:680.192px;width:9.000px;height:10.584px;font-size:9.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>结</span>
-<span id="c00005" class="pdf-char" style='left:441.705px;top:678.622px;width:3.324px;height:13.644px;font-size:12.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'> </span>
-<span id="c00006" class="pdf-char" style='left:445.029px;top:678.622px;width:8.676px;height:13.644px;font-size:12.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'> </span>
-<span id="c00007" class="pdf-char" style='left:453.705px;top:678.622px;width:3.324px;height:13.644px;font-size:12.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'> </span>
-<span id="c00008" class="pdf-char" style='left:457.029px;top:678.622px;width:8.676px;height:13.644px;font-size:12.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'> </span>
-<span id="c00009" class="pdf-char" style='left:465.705px;top:678.622px;width:3.324px;height:13.644px;font-size:12.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'> </span>
-<span id="c00010" class="pdf-char" style='left:469.029px;top:678.622px;width:2.676px;height:13.644px;font-size:12.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'> </span>
-<span id="c00011" class="pdf-char" style='left:471.705px;top:678.622px;width:6.660px;height:13.644px;font-size:12.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>1</span>
-<span id="c00012" class="pdf-char" style='left:478.365px;top:678.622px;width:6.660px;height:13.644px;font-size:12.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>4</span>
-<span id="c00013" class="pdf-char" style='left:485.025px;top:678.622px;width:6.660px;height:13.644px;font-size:12.000px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>3</span>
-<span id="c00014" class="pdf-char" style='left:496.789px;top:284.467px;width:10.000px;height:10.000px;font-size:10.000px;color:#ffffff;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>第</span>
-<span id="c00015" class="pdf-char" style='left:496.789px;top:294.457px;width:10.000px;height:10.000px;font-size:10.000px;color:#ffffff;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>三</span>
-<span id="c00016" class="pdf-char" style='left:496.789px;top:304.467px;width:10.000px;height:10.000px;font-size:10.000px;color:#ffffff;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>单</span>
-<span id="c00017" class="pdf-char" style='left:496.789px;top:314.457px;width:10.000px;height:10.000px;font-size:10.000px;color:#ffffff;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>元</span>
-<span id="c00018" class="pdf-char" style='left:240.221px;top:67.917px;width:16.000px;height:19.504px;font-size:16.000px;color:#0793d3;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>知</span>
-<span id="c00019" class="pdf-char" style='left:256.221px;top:67.917px;width:16.000px;height:19.504px;font-size:16.000px;color:#0793d3;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>识</span>
-<span id="c00020" class="pdf-char" style='left:272.221px;top:67.917px;width:16.000px;height:19.504px;font-size:16.000px;color:#0793d3;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>梳</span>
-<span id="c00021" class="pdf-char" style='left:288.221px;top:67.917px;width:16.000px;height:19.504px;font-size:16.000px;color:#0793d3;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>理</span>
+            <span id="c00001" class="pdf-char" style='left:405.705px;top:680.192px;width:9.000px;height:10.584px;font-size:9.000px;color:#231f20;opacity:1.000;;'>单</span>
+<span id="c00002" class="pdf-char" style='left:414.705px;top:680.192px;width:9.000px;height:10.584px;font-size:9.000px;color:#231f20;opacity:1.000;;'>元</span>
+<span id="c00003" class="pdf-char" style='left:423.705px;top:680.192px;width:9.000px;height:10.584px;font-size:9.000px;color:#231f20;opacity:1.000;;'>小</span>
+<span id="c00004" class="pdf-char" style='left:432.705px;top:680.192px;width:9.000px;height:10.584px;font-size:9.000px;color:#231f20;opacity:1.000;;'>结</span>
+<span id="c00005" class="pdf-char" style='left:441.705px;top:678.622px;width:3.324px;height:13.644px;font-size:12.000px;color:#231f20;opacity:1.000;;'> </span>
+<span id="c00006" class="pdf-char" style='left:445.029px;top:678.622px;width:8.676px;height:13.644px;font-size:12.000px;color:#231f20;opacity:1.000;;'> </span>
+<span id="c00007" class="pdf-char" style='left:453.705px;top:678.622px;width:3.324px;height:13.644px;font-size:12.000px;color:#231f20;opacity:1.000;;'> </span>
+<span id="c00008" class="pdf-char" style='left:457.029px;top:678.622px;width:8.676px;height:13.644px;font-size:12.000px;color:#231f20;opacity:1.000;;'> </span>
+<span id="c00009" class="pdf-char" style='left:465.705px;top:678.622px;width:3.324px;height:13.644px;font-size:12.000px;color:#231f20;opacity:1.000;;'> </span>
+<span id="c00010" class="pdf-char" style='left:469.029px;top:678.622px;width:2.676px;height:13.644px;font-size:12.000px;color:#231f20;opacity:1.000;;'> </span>
+<span id="c00011" class="pdf-char" style='left:471.705px;top:678.622px;width:6.660px;height:13.644px;font-size:12.000px;color:#231f20;opacity:1.000;;'>1</span>
+<span id="c00012" class="pdf-char" style='left:478.365px;top:678.622px;width:6.660px;height:13.644px;font-size:12.000px;color:#231f20;opacity:1.000;;'>4</span>
+<span id="c00013" class="pdf-char" style='left:485.025px;top:678.622px;width:6.660px;height:13.644px;font-size:12.000px;color:#231f20;opacity:1.000;;'>3</span>
+<span id="c00014" class="pdf-char" style='left:496.789px;top:284.467px;width:10.000px;height:10.000px;font-size:10.000px;color:#ffffff;opacity:1.000;;'>第</span>
+<span id="c00015" class="pdf-char" style='left:496.789px;top:294.457px;width:10.000px;height:10.000px;font-size:10.000px;color:#ffffff;opacity:1.000;;'>三</span>
+<span id="c00016" class="pdf-char" style='left:496.789px;top:304.467px;width:10.000px;height:10.000px;font-size:10.000px;color:#ffffff;opacity:1.000;;'>单</span>
+<span id="c00017" class="pdf-char" style='left:496.789px;top:314.457px;width:10.000px;height:10.000px;font-size:10.000px;color:#ffffff;opacity:1.000;;'>元</span>
+<span id="c00018" class="pdf-char" style='left:240.221px;top:67.917px;width:16.000px;height:19.504px;font-size:16.000px;color:#0793d3;opacity:1.000;;'>知</span>
+<span id="c00019" class="pdf-char" style='left:256.221px;top:67.917px;width:16.000px;height:19.504px;font-size:16.000px;color:#0793d3;opacity:1.000;;'>识</span>
+<span id="c00020" class="pdf-char" style='left:272.221px;top:67.917px;width:16.000px;height:19.504px;font-size:16.000px;color:#0793d3;opacity:1.000;;'>梳</span>
+<span id="c00021" class="pdf-char" style='left:288.221px;top:67.917px;width:16.000px;height:19.504px;font-size:16.000px;color:#0793d3;opacity:1.000;;'>理</span>
 <span id="c00022" class="pdf-char" style='left:68.221px;top:114.732px;width:12.000px;height:14.052px;font-size:12.000px;color:#0793d3;opacity:1.000;font-family:"Yu Gothic", "Hiragino Sans", "Noto Sans CJK JP", sans-serif;'>一</span>
 <span id="c00023" class="pdf-char" style='left:80.221px;top:114.732px;width:12.000px;height:14.052px;font-size:12.000px;color:#0793d3;opacity:1.000;font-family:"Yu Gothic", "Hiragino Sans", "Noto Sans CJK JP", sans-serif;'>、</span>
 <span id="c00024" class="pdf-char" style='left:92.221px;top:114.732px;width:12.000px;height:14.052px;font-size:12.000px;color:#0793d3;opacity:1.000;font-family:"Yu Gothic", "Hiragino Sans", "Noto Sans CJK JP", sans-serif;'>词</span>
@@ -337,62 +350,62 @@
 <span id="c00059" class="pdf-char" style='left:430.206px;top:175.429px;width:10.500px;height:12.296px;font-size:10.500px;color:#0793d3;opacity:1.000;font-family:"Yu Gothic", "Hiragino Sans", "Noto Sans CJK JP", sans-serif;'>定</span>
 <span id="c00060" class="pdf-char" style='left:440.706px;top:175.429px;width:10.500px;height:12.296px;font-size:10.500px;color:#0793d3;opacity:1.000;font-family:"Yu Gothic", "Hiragino Sans", "Noto Sans CJK JP", sans-serif;'>形</span>
 <span id="c00061" class="pdf-char" style='left:451.206px;top:175.429px;width:10.500px;height:12.296px;font-size:10.500px;color:#0793d3;opacity:1.000;font-family:"Yu Gothic", "Hiragino Sans", "Noto Sans CJK JP", sans-serif;'>式</span>
-<span id="c00062" class="pdf-char" style='left:100.065px;top:270.827px;width:5.250px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>V</span>
-<span id="c00063" class="pdf-char" style='left:105.327px;top:276.521px;width:3.061px;height:6.121px;font-size:6.122px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>1</span>
-<span id="c00064" class="pdf-char" style='left:151.833px;top:194.805px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>洗</span>
-<span id="c00065" class="pdf-char" style='left:162.333px;top:194.805px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>う</span>
-<span id="c00066" class="pdf-char" style='left:151.833px;top:213.810px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>書</span>
-<span id="c00067" class="pdf-char" style='left:162.333px;top:213.810px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>く</span>
-<span id="c00068" class="pdf-char" style='left:151.833px;top:232.815px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>泳</span>
-<span id="c00069" class="pdf-char" style='left:162.333px;top:232.815px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>ぐ</span>
-<span id="c00070" class="pdf-char" style='left:151.833px;top:251.820px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>話</span>
-<span id="c00071" class="pdf-char" style='left:162.333px;top:251.820px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>す</span>
-<span id="c00072" class="pdf-char" style='left:151.833px;top:270.825px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>立</span>
-<span id="c00073" class="pdf-char" style='left:162.333px;top:270.825px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>つ</span>
-<span id="c00074" class="pdf-char" style='left:151.833px;top:289.830px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>死</span>
-<span id="c00075" class="pdf-char" style='left:162.333px;top:289.830px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>ぬ</span>
-<span id="c00076" class="pdf-char" style='left:151.833px;top:308.835px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>遊</span>
-<span id="c00077" class="pdf-char" style='left:162.333px;top:308.835px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>ぶ</span>
-<span id="c00078" class="pdf-char" style='left:151.833px;top:327.840px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>読</span>
-<span id="c00079" class="pdf-char" style='left:162.333px;top:327.840px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>む</span>
-<span id="c00080" class="pdf-char" style='left:151.833px;top:346.845px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>作</span>
-<span id="c00081" class="pdf-char" style='left:162.333px;top:346.845px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>る</span>
-<span id="c00082" class="pdf-char" style='left:100.079px;top:375.353px;width:5.250px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>V</span>
-<span id="c00083" class="pdf-char" style='left:105.327px;top:381.042px;width:3.061px;height:6.121px;font-size:6.122px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>2</span>
-<span id="c00084" class="pdf-char" style='left:151.833px;top:365.841px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>見</span>
-<span id="c00085" class="pdf-char" style='left:162.333px;top:365.841px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>る</span>
-<span id="c00086" class="pdf-char" style='left:146.583px;top:384.846px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>食</span>
-<span id="c00087" class="pdf-char" style='left:157.083px;top:384.846px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>べ</span>
-<span id="c00088" class="pdf-char" style='left:167.583px;top:384.846px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>る</span>
-<span id="c00089" class="pdf-char" style='left:100.079px;top:413.354px;width:5.250px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>V</span>
-<span id="c00090" class="pdf-char" style='left:105.327px;top:419.050px;width:3.061px;height:6.121px;font-size:6.122px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>3</span>
-<span id="c00091" class="pdf-char" style='left:151.833px;top:403.849px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>す</span>
-<span id="c00092" class="pdf-char" style='left:162.333px;top:403.849px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>る</span>
-<span id="c00093" class="pdf-char" style='left:151.833px;top:422.854px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>来</span>
-<span id="c00094" class="pdf-char" style='left:162.333px;top:422.854px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>る</span>
-<span id="c00095" class="pdf-char" style='left:100.079px;top:451.362px;width:5.250px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>A</span>
-<span id="c00096" class="pdf-char" style='left:105.327px;top:457.058px;width:3.061px;height:6.121px;font-size:6.122px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>1</span>
-<span id="c00097" class="pdf-char" style='left:151.833px;top:441.856px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>い</span>
-<span id="c00098" class="pdf-char" style='left:162.333px;top:441.856px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>い</span>
-<span id="c00099" class="pdf-char" style='left:146.583px;top:460.861px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>美</span>
-<span id="c00100" class="pdf-char" style='left:157.083px;top:460.861px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>し</span>
-<span id="c00101" class="pdf-char" style='left:167.583px;top:460.861px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>い</span>
-<span id="c00102" class="pdf-char" style='left:100.079px;top:489.369px;width:5.250px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>A</span>
-<span id="c00103" class="pdf-char" style='left:105.327px;top:495.066px;width:3.061px;height:6.121px;font-size:6.122px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>2</span>
-<span id="c00104" class="pdf-char" style='left:146.583px;top:479.864px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>静</span>
-<span id="c00105" class="pdf-char" style='left:157.083px;top:479.864px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>か</span>
-<span id="c00106" class="pdf-char" style='left:167.583px;top:479.864px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>だ</span>
-<span id="c00107" class="pdf-char" style='left:141.333px;top:498.869px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>き</span>
-<span id="c00108" class="pdf-char" style='left:151.833px;top:498.869px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>れ</span>
-<span id="c00109" class="pdf-char" style='left:162.333px;top:498.869px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>い</span>
-<span id="c00110" class="pdf-char" style='left:172.833px;top:498.869px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>だ</span>
-<span id="c00111" class="pdf-char" style='left:88.487px;top:517.575px;width:10.500px;height:12.348px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>判</span>
-<span id="c00112" class="pdf-char" style='left:98.987px;top:517.575px;width:10.500px;height:12.348px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>断</span>
-<span id="c00113" class="pdf-char" style='left:109.487px;top:517.575px;width:10.500px;height:12.348px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>词</span>
-<span id="c00114" class="pdf-char" style='left:148.557px;top:517.874px;width:5.250px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>(</span>
-<span id="c00115" class="pdf-char" style='left:153.807px;top:517.874px;width:5.250px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>N</span>
-<span id="c00116" class="pdf-char" style='left:159.057px;top:517.874px;width:5.250px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>)</span>
-<span id="c00117" class="pdf-char" style='left:165.620px;top:517.874px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>だ</span>
+<span id="c00062" class="pdf-char" style='left:100.065px;top:270.827px;width:5.250px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>V</span>
+<span id="c00063" class="pdf-char" style='left:105.327px;top:276.521px;width:3.061px;height:6.121px;font-size:6.122px;color:#231f20;opacity:1.000;;'>1</span>
+<span id="c00064" class="pdf-char" style='left:151.833px;top:194.805px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>洗</span>
+<span id="c00065" class="pdf-char" style='left:162.333px;top:194.805px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>う</span>
+<span id="c00066" class="pdf-char" style='left:151.833px;top:213.810px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>書</span>
+<span id="c00067" class="pdf-char" style='left:162.333px;top:213.810px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>く</span>
+<span id="c00068" class="pdf-char" style='left:151.833px;top:232.815px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>泳</span>
+<span id="c00069" class="pdf-char" style='left:162.333px;top:232.815px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>ぐ</span>
+<span id="c00070" class="pdf-char" style='left:151.833px;top:251.820px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>話</span>
+<span id="c00071" class="pdf-char" style='left:162.333px;top:251.820px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>す</span>
+<span id="c00072" class="pdf-char" style='left:151.833px;top:270.825px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>立</span>
+<span id="c00073" class="pdf-char" style='left:162.333px;top:270.825px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>つ</span>
+<span id="c00074" class="pdf-char" style='left:151.833px;top:289.830px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>死</span>
+<span id="c00075" class="pdf-char" style='left:162.333px;top:289.830px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>ぬ</span>
+<span id="c00076" class="pdf-char" style='left:151.833px;top:308.835px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>遊</span>
+<span id="c00077" class="pdf-char" style='left:162.333px;top:308.835px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>ぶ</span>
+<span id="c00078" class="pdf-char" style='left:151.833px;top:327.840px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>読</span>
+<span id="c00079" class="pdf-char" style='left:162.333px;top:327.840px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>む</span>
+<span id="c00080" class="pdf-char" style='left:151.833px;top:346.845px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>作</span>
+<span id="c00081" class="pdf-char" style='left:162.333px;top:346.845px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>る</span>
+<span id="c00082" class="pdf-char" style='left:100.079px;top:375.353px;width:5.250px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>V</span>
+<span id="c00083" class="pdf-char" style='left:105.327px;top:381.042px;width:3.061px;height:6.121px;font-size:6.122px;color:#231f20;opacity:1.000;;'>2</span>
+<span id="c00084" class="pdf-char" style='left:151.833px;top:365.841px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>見</span>
+<span id="c00085" class="pdf-char" style='left:162.333px;top:365.841px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>る</span>
+<span id="c00086" class="pdf-char" style='left:146.583px;top:384.846px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>食</span>
+<span id="c00087" class="pdf-char" style='left:157.083px;top:384.846px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>べ</span>
+<span id="c00088" class="pdf-char" style='left:167.583px;top:384.846px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>る</span>
+<span id="c00089" class="pdf-char" style='left:100.079px;top:413.354px;width:5.250px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>V</span>
+<span id="c00090" class="pdf-char" style='left:105.327px;top:419.050px;width:3.061px;height:6.121px;font-size:6.122px;color:#231f20;opacity:1.000;;'>3</span>
+<span id="c00091" class="pdf-char" style='left:151.833px;top:403.849px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>す</span>
+<span id="c00092" class="pdf-char" style='left:162.333px;top:403.849px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>る</span>
+<span id="c00093" class="pdf-char" style='left:151.833px;top:422.854px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>来</span>
+<span id="c00094" class="pdf-char" style='left:162.333px;top:422.854px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>る</span>
+<span id="c00095" class="pdf-char" style='left:100.079px;top:451.362px;width:5.250px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>A</span>
+<span id="c00096" class="pdf-char" style='left:105.327px;top:457.058px;width:3.061px;height:6.121px;font-size:6.122px;color:#231f20;opacity:1.000;;'>1</span>
+<span id="c00097" class="pdf-char" style='left:151.833px;top:441.856px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>い</span>
+<span id="c00098" class="pdf-char" style='left:162.333px;top:441.856px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>い</span>
+<span id="c00099" class="pdf-char" style='left:146.583px;top:460.861px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>美</span>
+<span id="c00100" class="pdf-char" style='left:157.083px;top:460.861px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>し</span>
+<span id="c00101" class="pdf-char" style='left:167.583px;top:460.861px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>い</span>
+<span id="c00102" class="pdf-char" style='left:100.079px;top:489.369px;width:5.250px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>A</span>
+<span id="c00103" class="pdf-char" style='left:105.327px;top:495.066px;width:3.061px;height:6.121px;font-size:6.122px;color:#231f20;opacity:1.000;;'>2</span>
+<span id="c00104" class="pdf-char" style='left:146.583px;top:479.864px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>静</span>
+<span id="c00105" class="pdf-char" style='left:157.083px;top:479.864px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>か</span>
+<span id="c00106" class="pdf-char" style='left:167.583px;top:479.864px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>だ</span>
+<span id="c00107" class="pdf-char" style='left:141.333px;top:498.869px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>き</span>
+<span id="c00108" class="pdf-char" style='left:151.833px;top:498.869px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>れ</span>
+<span id="c00109" class="pdf-char" style='left:162.333px;top:498.869px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>い</span>
+<span id="c00110" class="pdf-char" style='left:172.833px;top:498.869px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>だ</span>
+<span id="c00111" class="pdf-char" style='left:88.487px;top:517.575px;width:10.500px;height:12.348px;font-size:10.500px;color:#231f20;opacity:1.000;;'>判</span>
+<span id="c00112" class="pdf-char" style='left:98.987px;top:517.575px;width:10.500px;height:12.348px;font-size:10.500px;color:#231f20;opacity:1.000;;'>断</span>
+<span id="c00113" class="pdf-char" style='left:109.487px;top:517.575px;width:10.500px;height:12.348px;font-size:10.500px;color:#231f20;opacity:1.000;;'>词</span>
+<span id="c00114" class="pdf-char" style='left:148.557px;top:517.874px;width:5.250px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>(</span>
+<span id="c00115" class="pdf-char" style='left:153.807px;top:517.874px;width:5.250px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>N</span>
+<span id="c00116" class="pdf-char" style='left:159.057px;top:517.874px;width:5.250px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>)</span>
+<span id="c00117" class="pdf-char" style='left:165.620px;top:517.874px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>だ</span>
 <span id="c00118" class="pdf-char" style='left:68.221px;top:559.571px;width:12.000px;height:14.052px;font-size:12.000px;color:#0793d3;opacity:1.000;font-family:"Yu Gothic", "Hiragino Sans", "Noto Sans CJK JP", sans-serif;'>二</span>
 <span id="c00119" class="pdf-char" style='left:80.221px;top:559.571px;width:12.000px;height:14.052px;font-size:12.000px;color:#0793d3;opacity:1.000;font-family:"Yu Gothic", "Hiragino Sans", "Noto Sans CJK JP", sans-serif;'>、</span>
 <span id="c00120" class="pdf-char" style='left:92.221px;top:559.571px;width:12.000px;height:14.052px;font-size:12.000px;color:#0793d3;opacity:1.000;font-family:"Yu Gothic", "Hiragino Sans", "Noto Sans CJK JP", sans-serif;'>副</span>
@@ -403,28 +416,28 @@
 <span id="c00125" class="pdf-char" style='left:241.984px;top:583.676px;width:10.500px;height:12.296px;font-size:10.500px;color:#0793d3;opacity:1.000;font-family:"Yu Gothic", "Hiragino Sans", "Noto Sans CJK JP", sans-serif;'>义</span>
 <span id="c00126" class="pdf-char" style='left:374.095px;top:583.676px;width:10.500px;height:12.296px;font-size:10.500px;color:#0793d3;opacity:1.000;font-family:"Yu Gothic", "Hiragino Sans", "Noto Sans CJK JP", sans-serif;'>例</span>
 <span id="c00127" class="pdf-char" style='left:384.595px;top:583.676px;width:10.500px;height:12.296px;font-size:10.500px;color:#0793d3;opacity:1.000;font-family:"Yu Gothic", "Hiragino Sans", "Noto Sans CJK JP", sans-serif;'>句</span>
-<span id="c00128" class="pdf-char" style='left:119.963px;top:605.889px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>か</span>
-<span id="c00129" class="pdf-char" style='left:130.463px;top:605.889px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>な</span>
-<span id="c00130" class="pdf-char" style='left:140.963px;top:605.889px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>り</span>
-<span id="c00131" class="pdf-char" style='left:220.984px;top:605.589px;width:10.500px;height:12.348px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>程</span>
-<span id="c00132" class="pdf-char" style='left:231.484px;top:605.589px;width:10.500px;height:12.348px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>度</span>
-<span id="c00133" class="pdf-char" style='left:241.984px;top:605.589px;width:10.500px;height:12.348px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>较</span>
-<span id="c00134" class="pdf-char" style='left:252.484px;top:605.589px;width:10.500px;height:12.348px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>高</span>
-<span id="c00135" class="pdf-char" style='left:114.713px;top:627.729px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>ず</span>
-<span id="c00136" class="pdf-char" style='left:125.213px;top:627.729px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>い</span>
-<span id="c00137" class="pdf-char" style='left:135.713px;top:627.729px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>ぶ</span>
-<span id="c00138" class="pdf-char" style='left:146.213px;top:627.729px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>ん</span>
-<span id="c00139" class="pdf-char" style='left:220.984px;top:627.430px;width:10.500px;height:12.348px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>程</span>
-<span id="c00140" class="pdf-char" style='left:231.484px;top:627.430px;width:10.500px;height:12.348px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>度</span>
-<span id="c00141" class="pdf-char" style='left:241.984px;top:627.430px;width:10.500px;height:12.348px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>较</span>
-<span id="c00142" class="pdf-char" style='left:252.484px;top:627.430px;width:10.500px;height:12.348px;font-size:10.500px;color:#231f20;opacity:1.000;font-family:"Yu Mincho", "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK JP", serif;'>高</span>
+<span id="c00128" class="pdf-char" style='left:119.963px;top:605.889px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>か</span>
+<span id="c00129" class="pdf-char" style='left:130.463px;top:605.889px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>な</span>
+<span id="c00130" class="pdf-char" style='left:140.963px;top:605.889px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>り</span>
+<span id="c00131" class="pdf-char" style='left:220.984px;top:605.589px;width:10.500px;height:12.348px;font-size:10.500px;color:#231f20;opacity:1.000;;'>程</span>
+<span id="c00132" class="pdf-char" style='left:231.484px;top:605.589px;width:10.500px;height:12.348px;font-size:10.500px;color:#231f20;opacity:1.000;;'>度</span>
+<span id="c00133" class="pdf-char" style='left:241.984px;top:605.589px;width:10.500px;height:12.348px;font-size:10.500px;color:#231f20;opacity:1.000;;'>较</span>
+<span id="c00134" class="pdf-char" style='left:252.484px;top:605.589px;width:10.500px;height:12.348px;font-size:10.500px;color:#231f20;opacity:1.000;;'>高</span>
+<span id="c00135" class="pdf-char" style='left:114.713px;top:627.729px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>ず</span>
+<span id="c00136" class="pdf-char" style='left:125.213px;top:627.729px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>い</span>
+<span id="c00137" class="pdf-char" style='left:135.713px;top:627.729px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>ぶ</span>
+<span id="c00138" class="pdf-char" style='left:146.213px;top:627.729px;width:10.500px;height:10.500px;font-size:10.500px;color:#231f20;opacity:1.000;;'>ん</span>
+<span id="c00139" class="pdf-char" style='left:220.984px;top:627.430px;width:10.500px;height:12.348px;font-size:10.500px;color:#231f20;opacity:1.000;;'>程</span>
+<span id="c00140" class="pdf-char" style='left:231.484px;top:627.430px;width:10.500px;height:12.348px;font-size:10.500px;color:#231f20;opacity:1.000;;'>度</span>
+<span id="c00141" class="pdf-char" style='left:241.984px;top:627.430px;width:10.500px;height:12.348px;font-size:10.500px;color:#231f20;opacity:1.000;;'>较</span>
+<span id="c00142" class="pdf-char" style='left:252.484px;top:627.430px;width:10.500px;height:12.348px;font-size:10.500px;color:#231f20;opacity:1.000;;'>高</span>
           </div>
           <div class="overlay" aria-label="pointread click layer">
             <div class="point-hotspot vocab" data-target="h-001" data-char-ids="[&quot;c00064&quot;, &quot;c00065&quot;]" data-audio-id="20e5ac902f2104cf"  data-audio-src="audio/20e5ac902f2104cf.mp3" title="洗う">
   <div class="hit" style='left:148.833px;top:191.805px;width:27.000px;height:16.500px;'></div>
 </div><div class="point-hotspot vocab" data-target="h-002" data-char-ids="[&quot;c00066&quot;, &quot;c00067&quot;]" data-audio-id="5ae29a233ea9143f"  data-audio-src="audio/5ae29a233ea9143f.mp3" title="書く">
   <div class="hit" style='left:148.833px;top:210.810px;width:27.000px;height:16.500px;'></div>
-</div><div class="point-hotspot vocab" data-target="h-003" data-char-ids="[&quot;c00068&quot;, &quot;c00069&quot;]" data-audio-id="40b84dfc2a6b6276"  data-audio-src="audio/40b84dfc2a6b6276.mp3" data-source-src="source_audio_slices/40b84dfc2a6b6276.mp3" title="泳ぐ">
+</div><div class="point-hotspot vocab" data-target="h-003" data-char-ids="[&quot;c00068&quot;, &quot;c00069&quot;]" data-audio-id="40b84dfc2a6b6276"  data-audio-src="audio/40b84dfc2a6b6276.mp3" title="泳ぐ">
   <div class="hit" style='left:148.833px;top:229.815px;width:27.000px;height:16.500px;'></div>
 </div><div class="point-hotspot vocab" data-target="h-004" data-char-ids="[&quot;c00070&quot;, &quot;c00071&quot;]" data-audio-id="26df935267669d6f"  data-audio-src="audio/26df935267669d6f.mp3" title="話す">
   <div class="hit" style='left:148.833px;top:248.820px;width:27.000px;height:16.500px;'></div>
@@ -440,11 +453,11 @@
   <div class="hit" style='left:148.833px;top:343.845px;width:27.000px;height:16.500px;'></div>
 </div><div class="point-hotspot vocab" data-target="h-010" data-char-ids="[&quot;c00084&quot;, &quot;c00085&quot;]" data-audio-id="c88ba17eb42241f0"  data-audio-src="audio/c88ba17eb42241f0.mp3" title="見る">
   <div class="hit" style='left:148.833px;top:362.841px;width:27.000px;height:16.500px;'></div>
-</div><div class="point-hotspot vocab" data-target="h-011" data-char-ids="[&quot;c00086&quot;, &quot;c00087&quot;, &quot;c00088&quot;]" data-audio-id="21dac08421064af8"  data-audio-src="audio/21dac08421064af8.mp3" title="食べる">
+</div><div class="point-hotspot vocab" data-target="h-011" data-char-ids="[&quot;c00086&quot;, &quot;c00087&quot;, &quot;c00088&quot;]" data-audio-id="21dac08421064af8"  data-audio-src="audio/21dac08421064af8.mp3" data-source-src="source_audio_slices/occurrences/p150-h011-21dac08421064af8.mp3" title="食べる">
   <div class="hit" style='left:143.583px;top:381.846px;width:37.500px;height:16.500px;'></div>
-</div><div class="point-hotspot vocab" data-target="h-012" data-char-ids="[&quot;c00128&quot;, &quot;c00129&quot;, &quot;c00130&quot;]" data-audio-id="8d7b6fe1d9609cac"  data-audio-src="audio/8d7b6fe1d9609cac.mp3" data-source-src="source_audio_slices/8d7b6fe1d9609cac.mp3" title="かなり">
+</div><div class="point-hotspot vocab" data-target="h-012" data-char-ids="[&quot;c00128&quot;, &quot;c00129&quot;, &quot;c00130&quot;]" data-audio-id="8d7b6fe1d9609cac"  data-audio-src="audio/8d7b6fe1d9609cac.mp3" title="かなり">
   <div class="hit" style='left:116.963px;top:602.889px;width:37.500px;height:16.500px;'></div>
-</div><div class="point-hotspot vocab" data-target="h-013" data-char-ids="[&quot;c00135&quot;, &quot;c00136&quot;, &quot;c00137&quot;, &quot;c00138&quot;]" data-audio-id="de5f05ddda5993df"  data-audio-src="audio/de5f05ddda5993df.mp3" data-source-src="source_audio_slices/de5f05ddda5993df.mp3" title="ずいぶん">
+</div><div class="point-hotspot vocab" data-target="h-013" data-char-ids="[&quot;c00135&quot;, &quot;c00136&quot;, &quot;c00137&quot;, &quot;c00138&quot;]" data-audio-id="de5f05ddda5993df"  data-audio-src="audio/de5f05ddda5993df.mp3" title="ずいぶん">
   <div class="hit" style='left:111.713px;top:624.729px;width:48.000px;height:16.500px;'></div>
 </div>
             
@@ -464,10 +477,10 @@
 <li><button type="button" data-target="h-005" data-audio-id="2dbcf362984d7eae" data-audio-src="audio/2dbcf362984d7eae.mp3"><b>词</b>立つ<span class="audio-badge synth">合成</span></button></li>
 <li><button type="button" data-target="h-006" data-audio-id="dbb430ebde582fbc" data-audio-src="audio/dbb430ebde582fbc.mp3"><b>词</b>死ぬ<span class="audio-badge synth">合成</span></button></li>
 <li><button type="button" data-target="h-007" data-audio-id="4e0d1a774877dedf" data-audio-src="audio/4e0d1a774877dedf.mp3"><b>词</b>遊ぶ<span class="audio-badge synth">合成</span></button></li>
-<li><button type="button" data-target="h-008" data-audio-id="7fc9b181f57ecc77" data-audio-src="audio/7fc9b181f57ecc77.mp3"><b>词</b>読む<span class="audio-badge synth">合成</span></button></li>
-<li><button type="button" data-target="h-009" data-audio-id="eb27f636d2c3d4ad" data-audio-src="audio/eb27f636d2c3d4ad.mp3"><b>词</b>作る<span class="audio-badge synth">合成</span></button></li>
+<li><button type="button" data-target="h-008" data-audio-id="7fc9b181f57ecc77" data-audio-src="audio/7fc9b181f57ecc77.mp3"><b>词</b>読む<span class="audio-badge source">原声</span></button></li>
+<li><button type="button" data-target="h-009" data-audio-id="eb27f636d2c3d4ad" data-audio-src="audio/eb27f636d2c3d4ad.mp3"><b>词</b>作る<span class="audio-badge source">原声</span></button></li>
 <li><button type="button" data-target="h-010" data-audio-id="c88ba17eb42241f0" data-audio-src="audio/c88ba17eb42241f0.mp3"><b>词</b>見る<span class="audio-badge synth">合成</span></button></li>
-<li><button type="button" data-target="h-011" data-audio-id="21dac08421064af8" data-audio-src="audio/21dac08421064af8.mp3"><b>词</b>食べる<span class="audio-badge synth">合成</span></button></li>
+<li><button type="button" data-target="h-011" data-audio-id="21dac08421064af8" data-audio-src="audio/21dac08421064af8.mp3"><b>词</b>食べる<span class="audio-badge source">原声</span></button></li>
 <li><button type="button" data-target="h-012" data-audio-id="8d7b6fe1d9609cac" data-audio-src="audio/8d7b6fe1d9609cac.mp3"><b>词</b>かなり<span class="audio-badge source">原声</span></button></li>
 <li><button type="button" data-target="h-013" data-audio-id="de5f05ddda5993df" data-audio-src="audio/de5f05ddda5993df.mp3"><b>词</b>ずいぶん<span class="audio-badge source">原声</span></button></li></ol>
       </div>
