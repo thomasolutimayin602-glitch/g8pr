@@ -443,6 +443,11 @@
         max-height: calc(100dvh - 130px);
       }
     }
+      /* Sidebar furigana ruby styling */
+    .item-text { line-height: 1.95; }
+    .item-text ruby { ruby-position: over; }
+    .item-text rt { font-size: 0.62em; color: #64748b; font-weight: 500; }
+    .point-item.active .item-text rt { color: #b91c1c; }
   </style>
 </head>
 <body>
@@ -918,24 +923,24 @@
         </div>
         <div class="sidebar-content">
           <ul class="point-list">
-            <li class="point-item sentence" data-id="p110_h000"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">思いやりの気持ちが大切ですね。</span></li>
-            <li class="point-item sentence" data-id="p110_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">では、次のグループ、どうぞ。</span></li>
-            <li class="point-item sentence" data-id="p110_h002"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">みんないろいろ提案しましたね。</span></li>
-            <li class="point-item sentence" data-id="p110_h003"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">どれも大切です。</span></li>
-            <li class="point-item sentence" data-id="p110_h004"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">みんなでちゃんと守りましょう。</span></li>
-            <li class="point-item sentence" data-id="p110_h005"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">李さんと陳さんのグループはそれぞれどんな場所でのマナーを検討しましたか。</span></li>
-            <li class="point-item sentence" data-id="p110_h006"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">下のに書きましょう。</span></li>
-            <li class="point-item vocab" data-id="p110_h007"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">李悠然のグループ</span></li>
-            <li class="point-item vocab" data-id="p110_h008"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">陳鋭のグループ</span></li>
-            <li class="point-item sentence" data-id="p110_h009"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">会話の中の提案の表現の特徴を話しましょう。</span></li>
-            <li class="point-item sentence" data-id="p110_h010"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">次は中山さんのグループの食堂でのマナーの提案です。</span></li>
-            <li class="point-item sentence" data-id="p110_h011"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">これらの内容を普通体に書き直しましょう。</span></li>
-            <li class="point-item sentence" data-id="p110_h012"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">みんな順番にご飯を取ります。</span></li>
-            <li class="point-item sentence" data-id="p110_h013"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">できるだけご飯を残しません。</span></li>
-            <li class="point-item sentence" data-id="p110_h014"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">食事の時は変な音を出しません。</span></li>
-            <li class="point-item sentence" data-id="p110_h015"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">列に割り込みません。</span></li>
-            <li class="point-item sentence" data-id="p110_h016"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">食事の後、きちんと食器を戻します。</span></li>
-            <li class="point-item sentence" data-id="p110_h017"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">ごみをちゃんと分別してごみ箱に捨てます。</span></li>
+            <li class="point-item sentence" data-id="p110_h000"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>思<rt>おも</rt></ruby>いやりの<ruby>気持<rt>きも</rt></ruby>ちが<ruby>大切<rt>たいせつ</rt></ruby>ですね。</span></li>
+            <li class="point-item sentence" data-id="p110_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">では、<ruby>次<rt>つぎ</rt></ruby>のグループ、どうぞ。</span></li>
+            <li class="point-item sentence" data-id="p110_h002"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">みんないろいろ<ruby>提案<rt>ていあん</rt></ruby>しましたね。</span></li>
+            <li class="point-item sentence" data-id="p110_h003"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">どれも<ruby>大切<rt>たいせつ</rt></ruby>です。</span></li>
+            <li class="point-item sentence" data-id="p110_h004"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">みんなでちゃんと<ruby>守<rt>まも</rt></ruby>りましょう。</span></li>
+            <li class="point-item sentence" data-id="p110_h005"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>李<rt>り</rt></ruby>さんと<ruby>陳<rt>ちん</rt></ruby>さんのグループはそれぞれどんな<ruby>場所<rt>ばしょ</rt></ruby>でのマナーを<ruby>検討<rt>けんとう</rt></ruby>しましたか。</span></li>
+            <li class="point-item sentence" data-id="p110_h006"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>下<rt>した</rt></ruby>のに<ruby>書<rt>か</rt></ruby>きましょう。</span></li>
+            <li class="point-item vocab" data-id="p110_h007"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>李悠然<rt>りゆうぜん</rt></ruby>のグループ</span></li>
+            <li class="point-item vocab" data-id="p110_h008"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>陳鋭<rt>ちんえい</rt></ruby>のグループ</span></li>
+            <li class="point-item sentence" data-id="p110_h009"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>会話<rt>かいわ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>の<ruby>提案<rt>ていあん</rt></ruby>の<ruby>表現<rt>ひょうげん</rt></ruby>の<ruby>特徴<rt>とくちょう</rt></ruby>を<ruby>話<rt>はな</rt></ruby>しましょう。</span></li>
+            <li class="point-item sentence" data-id="p110_h010"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>次<rt>つぎ</rt></ruby>は<ruby>中山<rt>なかやま</rt></ruby>さんのグループの<ruby>食堂<rt>しょくどう</rt></ruby>でのマナーの<ruby>提案<rt>ていあん</rt></ruby>です。</span></li>
+            <li class="point-item sentence" data-id="p110_h011"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">これらの<ruby>内容<rt>ないよう</rt></ruby>を<ruby>普通体<rt>ふつうたい</rt></ruby>に<ruby>書<rt>か</rt></ruby>き<ruby>直<rt>なお</rt></ruby>しましょう。</span></li>
+            <li class="point-item sentence" data-id="p110_h012"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">みんな<ruby>順番<rt>じゅんばん</rt></ruby>にご<ruby>飯<rt>はん</rt></ruby>を<ruby>取<rt>と</rt></ruby>ります。</span></li>
+            <li class="point-item sentence" data-id="p110_h013"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">できるだけご<ruby>飯<rt>はん</rt></ruby>を<ruby>残<rt>のこ</rt></ruby>しません。</span></li>
+            <li class="point-item sentence" data-id="p110_h014"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>食事<rt>しょくじ</rt></ruby>の<ruby>時<rt>とき</rt></ruby>は<ruby>変<rt>へん</rt></ruby>な<ruby>音<rt>おと</rt></ruby>を<ruby>出<rt>だ</rt></ruby>しません。</span></li>
+            <li class="point-item sentence" data-id="p110_h015"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>列<rt>れつ</rt></ruby>に<ruby>割<rt>わ</rt></ruby>り<ruby>込<rt>こ</rt></ruby>みません。</span></li>
+            <li class="point-item sentence" data-id="p110_h016"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>食事<rt>しょくじ</rt></ruby>の<ruby>後<rt>あと</rt></ruby>、きちんと<ruby>食器<rt>しょっき</rt></ruby>を<ruby>戻<rt>もど</rt></ruby>します。</span></li>
+            <li class="point-item sentence" data-id="p110_h017"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">ごみをちゃんと<ruby>分別<rt>ぶんべつ</rt></ruby>してごみ<ruby>箱<rt>ばこ</rt></ruby>に<ruby>捨<rt>す</rt></ruby>てます。</span></li>
 
 
           </ul>

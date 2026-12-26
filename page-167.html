@@ -443,6 +443,11 @@
         max-height: calc(100dvh - 130px);
       }
     }
+      /* Sidebar furigana ruby styling */
+    .item-text { line-height: 1.95; }
+    .item-text ruby { ruby-position: over; }
+    .item-text rt { font-size: 0.62em; color: #64748b; font-weight: 500; }
+    .point-item.active .item-text rt { color: #b91c1c; }
   </style>
 </head>
 <body>
@@ -1396,24 +1401,24 @@
         </div>
         <div class="sidebar-content">
           <ul class="point-list">
-            <li class="point-item sentence" data-id="p167_h000"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">本を借りに行く</span></li>
-            <li class="point-item sentence" data-id="p167_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">日本語の雑誌を買う</span></li>
-            <li class="point-item sentence" data-id="p167_h002"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">ピアノを習う</span></li>
-            <li class="point-item sentence" data-id="p167_h003"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">体育館で武術の練習をする</span></li>
-            <li class="point-item sentence" data-id="p167_h004"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">稽古は何時に始まりますか。</span></li>
-            <li class="point-item sentence" data-id="p167_h005"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">何時に始まるか分かりません。</span></li>
+            <li class="point-item sentence" data-id="p167_h000"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>本<rt>ほん</rt></ruby>を<ruby>借<rt>か</rt></ruby>りに<ruby>行<rt>い</rt></ruby>く</span></li>
+            <li class="point-item sentence" data-id="p167_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>日本語<rt>にほんご</rt></ruby>の<ruby>雑誌<rt>ざっし</rt></ruby>を<ruby>買<rt>か</rt></ruby>う</span></li>
+            <li class="point-item sentence" data-id="p167_h002"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">ピアノを<ruby>習<rt>なら</rt></ruby>う</span></li>
+            <li class="point-item sentence" data-id="p167_h003"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>体育館<rt>たいいくかん</rt></ruby>で<ruby>武術<rt>ぶじゅつ</rt></ruby>の<ruby>練習<rt>れんしゅう</rt></ruby>をする</span></li>
+            <li class="point-item sentence" data-id="p167_h004"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>稽古<rt>けいこ</rt></ruby>は<ruby>何時<rt>なんじ</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まりますか。</span></li>
+            <li class="point-item sentence" data-id="p167_h005"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>何時<rt>なんじ</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まるか<ruby>分<rt>わ</rt></ruby>かりません。</span></li>
             <li class="point-item sentence" data-id="p167_h006"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">あのう。</span></li>
-            <li class="point-item sentence" data-id="p167_h007"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">お手洗いはどこですか。</span></li>
+            <li class="point-item sentence" data-id="p167_h007"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">お<ruby>手洗<rt>てあら</rt></ruby>いはどこですか。</span></li>
             <li class="point-item sentence" data-id="p167_h008"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">すみません。</span></li>
-            <li class="point-item sentence" data-id="p167_h009"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">あしたのサッカーの試合は何時に終わりますか。</span></li>
-            <li class="point-item sentence" data-id="p167_h010"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">日本語では「手紙」と言います。</span></li>
-            <li class="point-item sentence" data-id="p167_h011"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">中国の江西省にあります。</span></li>
-            <li class="point-item sentence" data-id="p167_h012"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">梨とバナナ、どちらが甘いですか。</span></li>
-            <li class="point-item sentence" data-id="p167_h013"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">梨よりバナナのほうが甘いと思います。</span></li>
-            <li class="point-item sentence" data-id="p167_h014"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">このスーパーの小麦粉と米、どちらが高いですか。</span></li>
+            <li class="point-item sentence" data-id="p167_h009"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">あしたのサッカーの<ruby>試合<rt>しあい</rt></ruby>は<ruby>何時<rt>なんじ</rt></ruby>に<ruby>終<rt>お</rt></ruby>わりますか。</span></li>
+            <li class="point-item sentence" data-id="p167_h010"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>日本語<rt>にほんご</rt></ruby>では「<ruby>手紙<rt>てがみ</rt></ruby>」と<ruby>言<rt>い</rt></ruby>います。</span></li>
+            <li class="point-item sentence" data-id="p167_h011"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>中国<rt>ちゅうごく</rt></ruby>の<ruby>江西省<rt>こうせいしょう</rt></ruby>にあります。</span></li>
+            <li class="point-item sentence" data-id="p167_h012"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>梨<rt>なし</rt></ruby>とバナナ、どちらが<ruby>甘<rt>あま</rt></ruby>いですか。</span></li>
+            <li class="point-item sentence" data-id="p167_h013"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>梨<rt>なし</rt></ruby>よりバナナのほうが<ruby>甘<rt>あま</rt></ruby>いと<ruby>思<rt>おも</rt></ruby>います。</span></li>
+            <li class="point-item sentence" data-id="p167_h014"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">このスーパーの<ruby>小麦粉<rt>こむぎこ</rt></ruby>と<ruby>米<rt>こめ</rt></ruby>、どちらが<ruby>高<rt>たか</rt></ruby>いですか。</span></li>
             <li class="point-item sentence" data-id="p167_h015"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">そうですね。</span></li>
-            <li class="point-item sentence" data-id="p167_h016"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">大阪と京都、どちらが歴史が長いですか。</span></li>
-            <li class="point-item sentence" data-id="p167_h017"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">バスと地下鉄、どちらが速いですか。</span></li>
+            <li class="point-item sentence" data-id="p167_h016"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>大阪<rt>おおさか</rt></ruby>と<ruby>京都<rt>きょうと</rt></ruby>、どちらが<ruby>歴史<rt>れきし</rt></ruby>が<ruby>長<rt>なが</rt></ruby>いですか。</span></li>
+            <li class="point-item sentence" data-id="p167_h017"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">バスと<ruby>地下鉄<rt>ちかてつ</rt></ruby>、どちらが<ruby>速<rt>はや</rt></ruby>いですか。</span></li>
 
 
           </ul>

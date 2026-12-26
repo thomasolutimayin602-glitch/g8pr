@@ -443,6 +443,11 @@
         max-height: calc(100dvh - 130px);
       }
     }
+      /* Sidebar furigana ruby styling */
+    .item-text { line-height: 1.95; }
+    .item-text ruby { ruby-position: over; }
+    .item-text rt { font-size: 0.62em; color: #64748b; font-weight: 500; }
+    .point-item.active .item-text rt { color: #b91c1c; }
   </style>
 </head>
 <body>
@@ -882,9 +887,9 @@
         </div>
         <div class="sidebar-content">
           <ul class="point-list">
-            <li class="point-item sentence" data-id="p118_h000"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">今日は月曜日だから、博物館は休みだ。</span></li>
-            <li class="point-item sentence" data-id="p118_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">授業中、ちゃんとノートを取ってください。</span></li>
-            <li class="point-item sentence" data-id="p118_h002"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">今日は日曜日ですから、わたしは学校に行きません。</span></li>
+            <li class="point-item sentence" data-id="p118_h000"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>今日<rt>きょう</rt></ruby>は<ruby>月曜日<rt>げつようび</rt></ruby>だから、<ruby>博物館<rt>はくぶつかん</rt></ruby>は<ruby>休<rt>やす</rt></ruby>みだ。</span></li>
+            <li class="point-item sentence" data-id="p118_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>授業<rt>じゅぎょう</rt></ruby><ruby>中<rt>ちゅう</rt></ruby>、ちゃんとノートを<ruby>取<rt>と</rt></ruby>ってください。</span></li>
+            <li class="point-item sentence" data-id="p118_h002"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>今日<rt>きょう</rt></ruby>は<ruby>日曜日<rt>にちようび</rt></ruby>ですから、わたしは<ruby>学校<rt>がっこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>きません。</span></li>
 
           </ul>
         </div>

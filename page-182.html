@@ -482,6 +482,11 @@
       from { transform: scale(1); }
       to { transform: scale(1.12); }
     }
+      /* Sidebar furigana ruby styling */
+    .item-text { line-height: 1.95; }
+    .item-text ruby { ruby-position: over; }
+    .item-text rt { font-size: 0.62em; color: #64748b; font-weight: 500; }
+    .point-item.active .item-text rt { color: #b91c1c; }
   </style>
 </head>
 <body>
@@ -1285,9 +1290,9 @@
         </div>
         <div class="sidebar-content">
           <ul class="point-list">
-            <li class="point-item sentence" data-id="p182_h000"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">わたしは『紅楼夢』という小説を2回読みました。</span></li>
-            <li class="point-item sentence" data-id="p182_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">時代の発展に伴って、わたしたちの生活はもっと便利になりました。</span></li>
-            <li class="point-item sentence" data-id="p182_h002"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">2年前、わたしは日本語がぜんぜん分からなかった。</span></li>
+            <li class="point-item sentence" data-id="p182_h000"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">わたしは『<ruby>紅楼夢<rt>こうろうむ</rt></ruby>』という<ruby>小説<rt>しょうせつ</rt></ruby>を2<ruby>回<rt>かい</rt></ruby><ruby>読<rt>よ</rt></ruby>みました。</span></li>
+            <li class="point-item sentence" data-id="p182_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>時代<rt>じだい</rt></ruby>の<ruby>発展<rt>はってん</rt></ruby>に<ruby>伴<rt>ともな</rt></ruby>って、わたしたちの<ruby>生活<rt>せいかつ</rt></ruby>はもっと<ruby>便利<rt>べんり</rt></ruby>になりました。</span></li>
+            <li class="point-item sentence" data-id="p182_h002"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">2<ruby>年前<rt>ねんまえ</rt></ruby>、わたしは<ruby>日本語<rt>にほんご</rt></ruby>がぜんぜん<ruby>分<rt>わ</rt></ruby>からなかった。</span></li>
 
           </ul>
         </div>

@@ -482,6 +482,11 @@
       from { transform: scale(1); }
       to { transform: scale(1.12); }
     }
+      /* Sidebar furigana ruby styling */
+    .item-text { line-height: 1.95; }
+    .item-text ruby { ruby-position: over; }
+    .item-text rt { font-size: 0.62em; color: #64748b; font-weight: 500; }
+    .point-item.active .item-text rt { color: #b91c1c; }
   </style>
 </head>
 <body>
@@ -1553,19 +1558,19 @@
         </div>
         <div class="sidebar-content">
           <ul class="point-list">
-            <li class="point-item sentence" data-id="p196_h000"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">この店の魚はどうですか。</span></li>
-            <li class="point-item vocab" data-id="p196_h001"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">新鮮だ</span></li>
-            <li class="point-item vocab" data-id="p196_h002"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">値段が安い</span></li>
-            <li class="point-item sentence" data-id="p196_h003"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">この本はどうですか。</span></li>
-            <li class="point-item vocab" data-id="p196_h004"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">複雑だ</span></li>
-            <li class="point-item vocab" data-id="p196_h005"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">分からない言葉が多い</span></li>
-            <li class="point-item sentence" data-id="p196_h006"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">誰がコップを割りましたか。</span></li>
-            <li class="point-item sentence" data-id="p196_h007"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">教室の掃除は終わりましたか。</span></li>
-            <li class="point-item sentence" data-id="p196_h008"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">部屋の机の上に何がありますか。</span></li>
-            <li class="point-item sentence" data-id="p196_h009"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">王さんと李さん、どちらが足が速いですか。</span></li>
-            <li class="point-item sentence" data-id="p196_h010"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">漢字は美しくて、世界で最も古い文字の一つです。</span></li>
-            <li class="point-item sentence" data-id="p196_h011"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">この腕時計は値段が安く、質もいい。</span></li>
-            <li class="point-item sentence" data-id="p196_h012"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">授業が終わり、わたしは宿題を出しました。</span></li>
+            <li class="point-item sentence" data-id="p196_h000"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">この<ruby>店<rt>みせ</rt></ruby>の<ruby>魚<rt>さかな</rt></ruby>はどうですか。</span></li>
+            <li class="point-item vocab" data-id="p196_h001"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>新鮮<rt>しんせん</rt></ruby>だ</span></li>
+            <li class="point-item vocab" data-id="p196_h002"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>値段<rt>ねだん</rt></ruby>が<ruby>安<rt>やす</rt></ruby>い</span></li>
+            <li class="point-item sentence" data-id="p196_h003"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">この<ruby>本<rt>ほん</rt></ruby>はどうですか。</span></li>
+            <li class="point-item vocab" data-id="p196_h004"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>複雑<rt>ふくざつ</rt></ruby>だ</span></li>
+            <li class="point-item vocab" data-id="p196_h005"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>分<rt>わ</rt></ruby>からない<ruby>言葉<rt>ことば</rt></ruby>が<ruby>多<rt>おお</rt></ruby>い</span></li>
+            <li class="point-item sentence" data-id="p196_h006"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>誰<rt>だれ</rt></ruby>がコップを<ruby>割<rt>わ</rt></ruby>りましたか。</span></li>
+            <li class="point-item sentence" data-id="p196_h007"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>教室<rt>きょうしつ</rt></ruby>の<ruby>掃除<rt>そうじ</rt></ruby>は<ruby>終<rt>お</rt></ruby>わりましたか。</span></li>
+            <li class="point-item sentence" data-id="p196_h008"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>部屋<rt>へや</rt></ruby>の<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>何<rt>なに</rt></ruby>がありますか。</span></li>
+            <li class="point-item sentence" data-id="p196_h009"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>王<rt>おう</rt></ruby>さんと<ruby>李<rt>り</rt></ruby>さん、どちらが<ruby>足<rt>あし</rt></ruby>が<ruby>速<rt>はや</rt></ruby>いですか。</span></li>
+            <li class="point-item sentence" data-id="p196_h010"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>漢字<rt>かんじ</rt></ruby>は<ruby>美<rt>うつく</rt></ruby>しくて、<ruby>世界<rt>せかい</rt></ruby>で<ruby>最<rt>もっと</rt></ruby>も<ruby>古<rt>ふる</rt></ruby>い<ruby>文字<rt>もじ</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つです。</span></li>
+            <li class="point-item sentence" data-id="p196_h011"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">この<ruby>腕時計<rt>うでどけい</rt></ruby>は<ruby>値段<rt>ねだん</rt></ruby>が<ruby>安<rt>やす</rt></ruby>く、<ruby>質<rt>しつ</rt></ruby>もいい。</span></li>
+            <li class="point-item sentence" data-id="p196_h012"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>授業<rt>じゅぎょう</rt></ruby>が<ruby>終<rt>お</rt></ruby>わり、わたしは<ruby>宿題<rt>しゅくだい</rt></ruby>を<ruby>出<rt>だ</rt></ruby>しました。</span></li>
 
           </ul>
         </div>

@@ -443,6 +443,11 @@
         max-height: calc(100dvh - 130px);
       }
     }
+      /* Sidebar furigana ruby styling */
+    .item-text { line-height: 1.95; }
+    .item-text ruby { ruby-position: over; }
+    .item-text rt { font-size: 0.62em; color: #64748b; font-weight: 500; }
+    .point-item.active .item-text rt { color: #b91c1c; }
   </style>
 </head>
 <body>
@@ -690,8 +695,8 @@
         <div class="sidebar-content">
           <ul class="point-list">
             <li class="point-item vocab" data-id="p077_h000"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">やりましょう</span></li>
-            <li class="point-item vocab" data-id="p077_h001"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">字の作り方</span></li>
-            <li class="point-item vocab" data-id="p077_h002"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">意味や書き方の変化</span></li>
+            <li class="point-item vocab" data-id="p077_h001"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>字<rt>じ</rt></ruby>の<ruby>作<rt>つく</rt></ruby>り<ruby>方<rt>かた</rt></ruby></span></li>
+            <li class="point-item vocab" data-id="p077_h002"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>意味<rt>いみ</rt></ruby>や<ruby>書<rt>か</rt></ruby>き<ruby>方<rt>かた</rt></ruby>の<ruby>変化<rt>へんか</rt></ruby></span></li>
 
           </ul>
         </div>

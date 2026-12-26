@@ -443,6 +443,11 @@
         max-height: calc(100dvh - 130px);
       }
     }
+      /* Sidebar furigana ruby styling */
+    .item-text { line-height: 1.95; }
+    .item-text ruby { ruby-position: over; }
+    .item-text rt { font-size: 0.62em; color: #64748b; font-weight: 500; }
+    .point-item.active .item-text rt { color: #b91c1c; }
   </style>
 </head>
 <body>
@@ -1273,34 +1278,34 @@
         </div>
         <div class="sidebar-content">
           <ul class="point-list">
-            <li class="point-item sentence" data-id="p085_h000"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">李さんは今日、熱が出て、学校を休みました。</span></li>
-            <li class="point-item sentence" data-id="p085_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">今日は家で朝ご飯を食べてから、学校に行きました。</span></li>
-            <li class="point-item sentence" data-id="p085_h002"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">部屋が暑くて我慢できません。</span></li>
-            <li class="point-item vocab" data-id="p085_h003"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">あいだ⓪[間]</span></li>
+            <li class="point-item sentence" data-id="p085_h000"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>李<rt>り</rt></ruby>さんは<ruby>今日<rt>きょう</rt></ruby>、<ruby>熱<rt>ねつ</rt></ruby>が<ruby>出<rt>で</rt></ruby>て、<ruby>学校<rt>がっこう</rt></ruby>を<ruby>休<rt>やす</rt></ruby>みました。</span></li>
+            <li class="point-item sentence" data-id="p085_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>今日<rt>きょう</rt></ruby>は<ruby>家<rt>いえ</rt></ruby>で<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べてから、<ruby>学校<rt>がっこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>きました。</span></li>
+            <li class="point-item sentence" data-id="p085_h002"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>部屋<rt>へや</rt></ruby>が<ruby>暑<rt>あつ</rt></ruby>くて<ruby>我慢<rt>がまん</rt></ruby>できません。</span></li>
+            <li class="point-item vocab" data-id="p085_h003"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">あいだ⓪[<ruby>間<rt>あいだ</rt></ruby>]</span></li>
             <li class="point-item vocab" data-id="p085_h004"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">もしもし①</span></li>
-            <li class="point-item vocab" data-id="p085_h005"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">ばんごはん③[晩ご飯]</span></li>
-            <li class="point-item vocab" data-id="p085_h006"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">かわる⓪[代わる]</span></li>
-            <li class="point-item vocab" data-id="p085_h007"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">まつ①[待つ]</span></li>
-            <li class="point-item vocab" data-id="p085_h008"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">せんばづる④[千羽鶴]</span></li>
-            <li class="point-item vocab" data-id="p085_h009"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">みまい⓪[見舞い]</span></li>
-            <li class="point-item vocab" data-id="p085_h010"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">とびあがる④[飛び上がる]</span></li>
-            <li class="point-item vocab" data-id="p085_h011"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しつれい②[失礼]</span></li>
-            <li class="point-item vocab" data-id="p085_h012"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">たんにん⓪[担任]</span></li>
+            <li class="point-item vocab" data-id="p085_h005"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">ばんごはん③[<ruby>晩<rt>ばん</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p085_h006"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">かわる⓪[<ruby>代<rt>か</rt></ruby>わる]</span></li>
+            <li class="point-item vocab" data-id="p085_h007"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">まつ①[<ruby>待<rt>ま</rt></ruby>つ]</span></li>
+            <li class="point-item vocab" data-id="p085_h008"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">せんばづる④[<ruby>千羽鶴<rt>せんばづる</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p085_h009"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">みまい⓪[<ruby>見舞<rt>みま</rt></ruby>い]</span></li>
+            <li class="point-item vocab" data-id="p085_h010"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">とびあがる④[<ruby>飛<rt>と</rt></ruby>び<ruby>上<rt>あ</rt></ruby>がる]</span></li>
+            <li class="point-item vocab" data-id="p085_h011"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しつれい②[<ruby>失礼<rt>しつれい</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p085_h012"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">たんにん⓪[<ruby>担任<rt>たんにん</rt></ruby>]</span></li>
             <li class="point-item vocab" data-id="p085_h013"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">はっきり③</span></li>
-            <li class="point-item vocab" data-id="p085_h014"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">きょうみ①[興味]</span></li>
-            <li class="point-item vocab" data-id="p085_h015"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">せんたく⓪[洗濯]</span></li>
-            <li class="point-item vocab" data-id="p085_h016"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">ちゃかい⓪[茶会]</span></li>
-            <li class="point-item vocab" data-id="p085_h017"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">だいどころ⓪[台所]</span></li>
-            <li class="point-item vocab" data-id="p085_h018"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">ふる①[降る]</span></li>
-            <li class="point-item vocab" data-id="p085_h019"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">がいらいご⓪[外来語]</span></li>
-            <li class="point-item vocab" data-id="p085_h020"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">おてあらい③[お手洗い]</span></li>
+            <li class="point-item vocab" data-id="p085_h014"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">きょうみ①[<ruby>興味<rt>きょうみ</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p085_h015"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">せんたく⓪[<ruby>洗濯<rt>せんたく</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p085_h016"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">ちゃかい⓪[<ruby>茶会<rt>ちゃかい</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p085_h017"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">だいどころ⓪[<ruby>台所<rt>だいどころ</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p085_h018"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">ふる①[<ruby>降<rt>ふ</rt></ruby>る]</span></li>
+            <li class="point-item vocab" data-id="p085_h019"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">がいらいご⓪[<ruby>外来語<rt>がいらいご</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p085_h020"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">おてあらい③[お<ruby>手洗<rt>てあら</rt></ruby>い]</span></li>
             <li class="point-item vocab" data-id="p085_h021"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">エレベーター③</span></li>
-            <li class="point-item vocab" data-id="p085_h022"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">けいざんこうえん⑤[景山公園]</span></li>
+            <li class="point-item vocab" data-id="p085_h022"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">けいざんこうえん⑤[<ruby>景山公園<rt>けいざんこうえん</rt></ruby>]</span></li>
             <li class="point-item vocab" data-id="p085_h023"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">まっすぐ③</span></li>
-            <li class="point-item vocab" data-id="p085_h024"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">まちかど⓪[街角]</span></li>
-            <li class="point-item vocab" data-id="p085_h025"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">まがる⓪[曲がる]</span></li>
-            <li class="point-item vocab" data-id="p085_h026"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">あく⓪[空く]</span></li>
-            <li class="point-item vocab" data-id="p085_h027"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">がまん①[我慢]</span></li>
+            <li class="point-item vocab" data-id="p085_h024"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">まちかど⓪[<ruby>街角<rt>まちかど</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p085_h025"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">まがる⓪[<ruby>曲<rt>ま</rt></ruby>がる]</span></li>
+            <li class="point-item vocab" data-id="p085_h026"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">あく⓪[<ruby>空<rt>あ</rt></ruby>く]</span></li>
+            <li class="point-item vocab" data-id="p085_h027"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">がまん①[<ruby>我慢<rt>がまん</rt></ruby>]</span></li>
 
           </ul>
         </div>

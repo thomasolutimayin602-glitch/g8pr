@@ -443,6 +443,11 @@
         max-height: calc(100dvh - 130px);
       }
     }
+      /* Sidebar furigana ruby styling */
+    .item-text { line-height: 1.95; }
+    .item-text ruby { ruby-position: over; }
+    .item-text rt { font-size: 0.62em; color: #64748b; font-weight: 500; }
+    .point-item.active .item-text rt { color: #b91c1c; }
   </style>
 </head>
 <body>
@@ -1021,18 +1026,18 @@
         </div>
         <div class="sidebar-content">
           <ul class="point-list">
-            <li class="point-item sentence" data-id="p155_h000"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">丈夫でしたが、軽くありませんでした。</span></li>
-            <li class="point-item sentence" data-id="p155_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">軽かったですが、丈夫ではありませんでした。</span></li>
-            <li class="point-item sentence" data-id="p155_h002"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">軽かったですが、値段が高かったです。</span></li>
-            <li class="point-item vocab" data-id="p155_h003"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">交通</span></li>
-            <li class="point-item vocab" data-id="p155_h004"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">住宅</span></li>
-            <li class="point-item vocab" data-id="p155_h005"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">公園</span></li>
-            <li class="point-item vocab" data-id="p155_h006"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">果樹園</span></li>
-            <li class="point-item vocab" data-id="p155_h007"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">社会実践報告</span></li>
-            <li class="point-item vocab" data-id="p155_h008"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">報告人</span></li>
-            <li class="point-item vocab" data-id="p155_h009"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">日付</span></li>
-            <li class="point-item vocab" data-id="p155_h010"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">報告内容（約100字）</span></li>
-            <li class="point-item sentence" data-id="p155_h011"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">先日、バスで「向阳新村」へ行った。</span></li>
+            <li class="point-item sentence" data-id="p155_h000"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>丈夫<rt>じょうぶ</rt></ruby>でしたが、<ruby>軽<rt>かる</rt></ruby>くありませんでした。</span></li>
+            <li class="point-item sentence" data-id="p155_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>軽<rt>かる</rt></ruby>かったですが、<ruby>丈夫<rt>じょうぶ</rt></ruby>ではありませんでした。</span></li>
+            <li class="point-item sentence" data-id="p155_h002"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>軽<rt>かる</rt></ruby>かったですが、<ruby>値段<rt>ねだん</rt></ruby>が<ruby>高<rt>たか</rt></ruby>かったです。</span></li>
+            <li class="point-item vocab" data-id="p155_h003"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>交通<rt>こうつう</rt></ruby></span></li>
+            <li class="point-item vocab" data-id="p155_h004"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>住宅<rt>じゅうたく</rt></ruby></span></li>
+            <li class="point-item vocab" data-id="p155_h005"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>公園<rt>こうえん</rt></ruby></span></li>
+            <li class="point-item vocab" data-id="p155_h006"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>果樹園<rt>かじゅえん</rt></ruby></span></li>
+            <li class="point-item vocab" data-id="p155_h007"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>社会<rt>しゃかい</rt></ruby><ruby>実践<rt>じっせん</rt></ruby><ruby>報告<rt>ほうこく</rt></ruby></span></li>
+            <li class="point-item vocab" data-id="p155_h008"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>報告人<rt>ほうこくにん</rt></ruby></span></li>
+            <li class="point-item vocab" data-id="p155_h009"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>日付<rt>ひづけ</rt></ruby></span></li>
+            <li class="point-item vocab" data-id="p155_h010"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>報告<rt>ほうこく</rt></ruby><ruby>内容<rt>ないよう</rt></ruby>（<ruby>約<rt>やく</rt></ruby>100<ruby>字<rt>じ</rt></ruby>）</span></li>
+            <li class="point-item sentence" data-id="p155_h011"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>先日<rt>せんじつ</rt></ruby>、バスで「<ruby>向阳新村<rt>こうようしんそん</rt></ruby>」へ<ruby>行<rt>い</rt></ruby>った。</span></li>
 
           </ul>
         </div>

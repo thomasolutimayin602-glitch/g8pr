@@ -443,6 +443,11 @@
         max-height: calc(100dvh - 130px);
       }
     }
+      /* Sidebar furigana ruby styling */
+    .item-text { line-height: 1.95; }
+    .item-text ruby { ruby-position: over; }
+    .item-text rt { font-size: 0.62em; color: #64748b; font-weight: 500; }
+    .point-item.active .item-text rt { color: #b91c1c; }
   </style>
 </head>
 <body>
@@ -1124,20 +1129,20 @@
         </div>
         <div class="sidebar-content">
           <ul class="point-list">
-            <li class="point-item sentence" data-id="p255_h000"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">印刷技術の発展に力を尽くした人たちへの理解も深まった。</span></li>
-            <li class="point-item sentence" data-id="p255_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">一人の力は小さく、弱いものです。</span></li>
-            <li class="point-item sentence" data-id="p255_h002"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">人類と自然の共生は動物や植物の生存にも大事で、人類の持続的な発展にも必要です。</span></li>
-            <li class="point-item sentence" data-id="p255_h003"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">具は肉、野菜などの食材を細かく切って作ります。</span></li>
-            <li class="point-item sentence" data-id="p255_h004"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">ええ、とてもおもしろくて楽しいです。</span></li>
-            <li class="point-item sentence" data-id="p255_h005"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">ウイルスのことをよく知り、ウイルス感染の予防に十分気を付けることがとても重要だ。</span></li>
-            <li class="point-item sentence" data-id="p255_h006"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">ええ、調べてから伝えたいと思います。</span></li>
-            <li class="point-item sentence" data-id="p255_h007"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">昔の人は、ものの形をまねたり、いくつかの字を組み合わせたりして、字を作りました。</span></li>
-            <li class="point-item sentence" data-id="p255_h008"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">これから、わたしたちの町はもっと住みやすくなって、みんな幸せな毎日を送ることができるだろう。</span></li>
-            <li class="point-item sentence" data-id="p255_h009"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">わたしは北京に行って、万里の長城に登りました。</span></li>
-            <li class="point-item sentence" data-id="p255_h010"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">王さんは上海に行って、李さんは広州に行きます。</span></li>
-            <li class="point-item sentence" data-id="p255_h011"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">中国では、よく大皿から料理を取って食べます。</span></li>
-            <li class="point-item sentence" data-id="p255_h012"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">この字の書き方は今と違って、読むことができませんね。</span></li>
-            <li class="point-item sentence" data-id="p255_h013"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">陸羽の『茶経』は最も古いお茶の専門書で、日本の茶道に大きな影響を与えましたね。</span></li>
+            <li class="point-item sentence" data-id="p255_h000"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>印刷<rt>いんさつ</rt></ruby><ruby>技術<rt>ぎじゅつ</rt></ruby>の<ruby>発展<rt>はってん</rt></ruby>に<ruby>力<rt>ちから</rt></ruby>を<ruby>尽<rt>つ</rt></ruby>くした<ruby>人<rt>ひと</rt></ruby>たちへの<ruby>理解<rt>りかい</rt></ruby>も<ruby>深<rt>ふか</rt></ruby>まった。</span></li>
+            <li class="point-item sentence" data-id="p255_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>一人<rt>ひとり</rt></ruby>の<ruby>力<rt>ちから</rt></ruby>は<ruby>小<rt>ちい</rt></ruby>さく、<ruby>弱<rt>よわ</rt></ruby>いものです。</span></li>
+            <li class="point-item sentence" data-id="p255_h002"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>人類<rt>じんるい</rt></ruby>と<ruby>自然<rt>しぜん</rt></ruby>の<ruby>共生<rt>きょうせい</rt></ruby>は<ruby>動物<rt>どうぶつ</rt></ruby>や<ruby>植物<rt>しょくぶつ</rt></ruby>の<ruby>生存<rt>せいぞん</rt></ruby>にも<ruby>大事<rt>だいじ</rt></ruby>で、<ruby>人類<rt>じんるい</rt></ruby>の<ruby>持続的<rt>じぞくてき</rt></ruby>な<ruby>発展<rt>はってん</rt></ruby>にも<ruby>必要<rt>ひつよう</rt></ruby>です。</span></li>
+            <li class="point-item sentence" data-id="p255_h003"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>具<rt>ぐ</rt></ruby>は<ruby>肉<rt>にく</rt></ruby>、<ruby>野菜<rt>やさい</rt></ruby>などの<ruby>食材<rt>しょくざい</rt></ruby>を<ruby>細<rt>こま</rt></ruby>かく<ruby>切<rt>き</rt></ruby>って<ruby>作<rt>つく</rt></ruby>ります。</span></li>
+            <li class="point-item sentence" data-id="p255_h004"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">ええ、とてもおもしろくて<ruby>楽<rt>たの</rt></ruby>しいです。</span></li>
+            <li class="point-item sentence" data-id="p255_h005"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">ウイルスのことをよく<ruby>知<rt>し</rt></ruby>り、ウイルス<ruby>感染<rt>かんせん</rt></ruby>の<ruby>予防<rt>よぼう</rt></ruby>に<ruby>十分<rt>じゅうぶん</rt></ruby><ruby>気<rt>き</rt></ruby>を<ruby>付<rt>つ</rt></ruby>けることがとても<ruby>重要<rt>じゅうよう</rt></ruby>だ。</span></li>
+            <li class="point-item sentence" data-id="p255_h006"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">ええ、<ruby>調<rt>しら</rt></ruby>べてから<ruby>伝<rt>つた</rt></ruby>えたいと<ruby>思<rt>おも</rt></ruby>います。</span></li>
+            <li class="point-item sentence" data-id="p255_h007"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>昔<rt>むかし</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、ものの<ruby>形<rt>かたち</rt></ruby>をまねたり、いくつかの<ruby>字<rt>じ</rt></ruby>を<ruby>組<rt>く</rt></ruby>み<ruby>合<rt>あ</rt></ruby>わせたりして、<ruby>字<rt>じ</rt></ruby>を<ruby>作<rt>つく</rt></ruby>りました。</span></li>
+            <li class="point-item sentence" data-id="p255_h008"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">これから、わたしたちの<ruby>町<rt>まち</rt></ruby>はもっと<ruby>住<rt>す</rt></ruby>みやすくなって、みんな<ruby>幸<rt>しあわ</rt></ruby>せな<ruby>毎日<rt>まいにち</rt></ruby>を<ruby>送<rt>おく</rt></ruby>ることができるだろう。</span></li>
+            <li class="point-item sentence" data-id="p255_h009"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">わたしは<ruby>北京<rt>ぺきん</rt></ruby>に<ruby>行<rt>い</rt></ruby>って、<ruby>万里<rt>ばんり</rt></ruby>の<ruby>長城<rt>ちょうじょう</rt></ruby>に<ruby>登<rt>のぼ</rt></ruby>りました。</span></li>
+            <li class="point-item sentence" data-id="p255_h010"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>王<rt>おう</rt></ruby>さんは<ruby>上海<rt>しゃんはい</rt></ruby>に<ruby>行<rt>い</rt></ruby>って、<ruby>李<rt>り</rt></ruby>さんは<ruby>広州<rt>こうしゅう</rt></ruby>に<ruby>行<rt>い</rt></ruby>きます。</span></li>
+            <li class="point-item sentence" data-id="p255_h011"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>中国<rt>ちゅうごく</rt></ruby>では、よく<ruby>大皿<rt>おおざら</rt></ruby>から<ruby>料理<rt>りょうり</rt></ruby>を<ruby>取<rt>と</rt></ruby>って<ruby>食<rt>た</rt></ruby>べます。</span></li>
+            <li class="point-item sentence" data-id="p255_h012"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">この<ruby>字<rt>じ</rt></ruby>の<ruby>書<rt>か</rt></ruby>き<ruby>方<rt>かた</rt></ruby>は<ruby>今<rt>いま</rt></ruby>と<ruby>違<rt>ちが</rt></ruby>って、<ruby>読<rt>よ</rt></ruby>むことができませんね。</span></li>
+            <li class="point-item sentence" data-id="p255_h013"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>陸羽<rt>りくう</rt></ruby>の『<ruby>茶経<rt>ちゃきょう</rt></ruby>』は<ruby>最<rt>もっと</rt></ruby>も<ruby>古<rt>ふる</rt></ruby>いお<ruby>茶<rt>ちゃ</rt></ruby>の<ruby>専門書<rt>せんもんしょ</rt></ruby>で、<ruby>日本<rt>にほん</rt></ruby>の<ruby>茶道<rt>さどう</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きな<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>与<rt>あた</rt></ruby>えましたね。</span></li>
 
           </ul>
         </div>

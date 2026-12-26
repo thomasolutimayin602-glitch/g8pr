@@ -443,6 +443,11 @@
         max-height: calc(100dvh - 130px);
       }
     }
+      /* Sidebar furigana ruby styling */
+    .item-text { line-height: 1.95; }
+    .item-text ruby { ruby-position: over; }
+    .item-text rt { font-size: 0.62em; color: #64748b; font-weight: 500; }
+    .point-item.active .item-text rt { color: #b91c1c; }
   </style>
 </head>
 <body>
@@ -1238,43 +1243,43 @@
         </div>
         <div class="sidebar-content">
           <ul class="point-list">
-            <li class="point-item sentence" data-id="p129_h000"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">わたしは本を作るのに興味があって、1月16日に印刷博物館へ行って、活字印刷を体験した。</span></li>
-            <li class="point-item vocab" data-id="p129_h001"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">洗う</span></li>
-            <li class="point-item vocab" data-id="p129_h002"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">洗った</span></li>
-            <li class="point-item vocab" data-id="p129_h003"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">洗わなかった</span></li>
-            <li class="point-item vocab" data-id="p129_h004"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">書く</span></li>
-            <li class="point-item vocab" data-id="p129_h005"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">書いた</span></li>
-            <li class="point-item vocab" data-id="p129_h006"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">書かなかった</span></li>
-            <li class="point-item vocab" data-id="p129_h007"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">泳ぐ</span></li>
-            <li class="point-item vocab" data-id="p129_h008"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">泳いだ</span></li>
-            <li class="point-item vocab" data-id="p129_h009"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">泳がなかった</span></li>
-            <li class="point-item vocab" data-id="p129_h010"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">話す</span></li>
-            <li class="point-item vocab" data-id="p129_h011"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">話した</span></li>
-            <li class="point-item vocab" data-id="p129_h012"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">話さなかった</span></li>
-            <li class="point-item vocab" data-id="p129_h013"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">立つ</span></li>
-            <li class="point-item vocab" data-id="p129_h014"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">立った</span></li>
-            <li class="point-item vocab" data-id="p129_h015"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">立たなかった</span></li>
-            <li class="point-item vocab" data-id="p129_h016"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">死ぬ</span></li>
-            <li class="point-item vocab" data-id="p129_h017"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">死んだ</span></li>
-            <li class="point-item vocab" data-id="p129_h018"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">死ななかった</span></li>
-            <li class="point-item vocab" data-id="p129_h019"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">遊ぶ</span></li>
-            <li class="point-item vocab" data-id="p129_h020"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">遊んだ</span></li>
-            <li class="point-item vocab" data-id="p129_h021"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">遊ばなかった</span></li>
-            <li class="point-item vocab" data-id="p129_h022"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">読む</span></li>
-            <li class="point-item vocab" data-id="p129_h023"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">読んだ</span></li>
-            <li class="point-item vocab" data-id="p129_h024"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">読まなかった</span></li>
-            <li class="point-item vocab" data-id="p129_h025"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">作る</span></li>
-            <li class="point-item vocab" data-id="p129_h026"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">作った</span></li>
-            <li class="point-item vocab" data-id="p129_h027"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">作らなかった</span></li>
-            <li class="point-item vocab" data-id="p129_h028"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">見る</span></li>
-            <li class="point-item vocab" data-id="p129_h029"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">見た</span></li>
-            <li class="point-item vocab" data-id="p129_h030"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">見なかった</span></li>
-            <li class="point-item vocab" data-id="p129_h031"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">食べる</span></li>
-            <li class="point-item vocab" data-id="p129_h032"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">食べた</span></li>
-            <li class="point-item vocab" data-id="p129_h033"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">食べなかった</span></li>
-            <li class="point-item vocab" data-id="p129_h034"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">来る</span></li>
-            <li class="point-item vocab" data-id="p129_h035"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">来た</span></li>
-            <li class="point-item vocab" data-id="p129_h036"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">来なかった</span></li>
+            <li class="point-item sentence" data-id="p129_h000"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">わたしは<ruby>本<rt>ほん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>るのに<ruby>興味<rt>きょうみ</rt></ruby>があって、1<ruby>月<rt>がつ</rt></ruby>16<ruby>日<rt>にち</rt></ruby>に<ruby>印刷<rt>いんさつ</rt></ruby><ruby>博物館<rt>はくぶつかん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>って、<ruby>活字<rt>かつじ</rt></ruby><ruby>印刷<rt>いんさつ</rt></ruby>を<ruby>体験<rt>たいけん</rt></ruby>した。</span></li>
+            <li class="point-item vocab" data-id="p129_h001"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>洗<rt>あら</rt></ruby>う</span></li>
+            <li class="point-item vocab" data-id="p129_h002"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>洗<rt>あら</rt></ruby>った</span></li>
+            <li class="point-item vocab" data-id="p129_h003"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>洗<rt>あら</rt></ruby>わなかった</span></li>
+            <li class="point-item vocab" data-id="p129_h004"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>書<rt>か</rt></ruby>く</span></li>
+            <li class="point-item vocab" data-id="p129_h005"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>書<rt>か</rt></ruby>いた</span></li>
+            <li class="point-item vocab" data-id="p129_h006"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>書<rt>か</rt></ruby>かなかった</span></li>
+            <li class="point-item vocab" data-id="p129_h007"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>泳<rt>およ</rt></ruby>ぐ</span></li>
+            <li class="point-item vocab" data-id="p129_h008"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>泳<rt>およ</rt></ruby>いだ</span></li>
+            <li class="point-item vocab" data-id="p129_h009"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>泳<rt>およ</rt></ruby>がなかった</span></li>
+            <li class="point-item vocab" data-id="p129_h010"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>話<rt>はな</rt></ruby>す</span></li>
+            <li class="point-item vocab" data-id="p129_h011"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>話<rt>はな</rt></ruby>した</span></li>
+            <li class="point-item vocab" data-id="p129_h012"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>話<rt>はな</rt></ruby>さなかった</span></li>
+            <li class="point-item vocab" data-id="p129_h013"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>立<rt>た</rt></ruby>つ</span></li>
+            <li class="point-item vocab" data-id="p129_h014"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>立<rt>た</rt></ruby>った</span></li>
+            <li class="point-item vocab" data-id="p129_h015"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>立<rt>た</rt></ruby>たなかった</span></li>
+            <li class="point-item vocab" data-id="p129_h016"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>死<rt>し</rt></ruby>ぬ</span></li>
+            <li class="point-item vocab" data-id="p129_h017"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>死<rt>し</rt></ruby>んだ</span></li>
+            <li class="point-item vocab" data-id="p129_h018"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>死<rt>し</rt></ruby>ななかった</span></li>
+            <li class="point-item vocab" data-id="p129_h019"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>遊<rt>あそ</rt></ruby>ぶ</span></li>
+            <li class="point-item vocab" data-id="p129_h020"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>遊<rt>あそ</rt></ruby>んだ</span></li>
+            <li class="point-item vocab" data-id="p129_h021"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>遊<rt>あそ</rt></ruby>ばなかった</span></li>
+            <li class="point-item vocab" data-id="p129_h022"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>読<rt>よ</rt></ruby>む</span></li>
+            <li class="point-item vocab" data-id="p129_h023"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>読<rt>よ</rt></ruby>んだ</span></li>
+            <li class="point-item vocab" data-id="p129_h024"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>読<rt>よ</rt></ruby>まなかった</span></li>
+            <li class="point-item vocab" data-id="p129_h025"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>作<rt>つく</rt></ruby>る</span></li>
+            <li class="point-item vocab" data-id="p129_h026"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>作<rt>つく</rt></ruby>った</span></li>
+            <li class="point-item vocab" data-id="p129_h027"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>作<rt>つく</rt></ruby>らなかった</span></li>
+            <li class="point-item vocab" data-id="p129_h028"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>見<rt>み</rt></ruby>る</span></li>
+            <li class="point-item vocab" data-id="p129_h029"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>見<rt>み</rt></ruby>た</span></li>
+            <li class="point-item vocab" data-id="p129_h030"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>見<rt>み</rt></ruby>なかった</span></li>
+            <li class="point-item vocab" data-id="p129_h031"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>食<rt>た</rt></ruby>べる</span></li>
+            <li class="point-item vocab" data-id="p129_h032"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>食<rt>た</rt></ruby>べた</span></li>
+            <li class="point-item vocab" data-id="p129_h033"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>食<rt>た</rt></ruby>べなかった</span></li>
+            <li class="point-item vocab" data-id="p129_h034"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>来<rt>く</rt></ruby>る</span></li>
+            <li class="point-item vocab" data-id="p129_h035"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>来<rt>き</rt></ruby>た</span></li>
+            <li class="point-item vocab" data-id="p129_h036"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>来<rt>こ</rt></ruby>なかった</span></li>
             <li class="point-item vocab" data-id="p129_h037"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">する</span></li>
             <li class="point-item vocab" data-id="p129_h038"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">した</span></li>
             <li class="point-item vocab" data-id="p129_h039"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">しなかった</span></li>
@@ -1282,24 +1287,24 @@
             <li class="point-item vocab" data-id="p129_h041"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">よい</span></li>
             <li class="point-item vocab" data-id="p129_h042"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">よかった</span></li>
             <li class="point-item vocab" data-id="p129_h043"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">よくなかった</span></li>
-            <li class="point-item vocab" data-id="p129_h044"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">多い</span></li>
-            <li class="point-item vocab" data-id="p129_h045"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">多かった</span></li>
-            <li class="point-item vocab" data-id="p129_h046"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">多くなかった</span></li>
-            <li class="point-item vocab" data-id="p129_h047"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">易しい</span></li>
-            <li class="point-item vocab" data-id="p129_h048"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">易しかった</span></li>
-            <li class="point-item vocab" data-id="p129_h049"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">易しくなかった</span></li>
-            <li class="point-item vocab" data-id="p129_h050"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">好きだ</span></li>
-            <li class="point-item vocab" data-id="p129_h051"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">好きだった</span></li>
-            <li class="point-item vocab" data-id="p129_h052"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">好きじゃなかった</span></li>
-            <li class="point-item vocab" data-id="p129_h053"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">好きではなかった</span></li>
+            <li class="point-item vocab" data-id="p129_h044"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>多<rt>おお</rt></ruby>い</span></li>
+            <li class="point-item vocab" data-id="p129_h045"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>多<rt>おお</rt></ruby>かった</span></li>
+            <li class="point-item vocab" data-id="p129_h046"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>多<rt>おお</rt></ruby>くなかった</span></li>
+            <li class="point-item vocab" data-id="p129_h047"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>易<rt>やさ</rt></ruby>しい</span></li>
+            <li class="point-item vocab" data-id="p129_h048"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>易<rt>やさ</rt></ruby>しかった</span></li>
+            <li class="point-item vocab" data-id="p129_h049"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>易<rt>やさ</rt></ruby>しくなかった</span></li>
+            <li class="point-item vocab" data-id="p129_h050"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>好<rt>す</rt></ruby>きだ</span></li>
+            <li class="point-item vocab" data-id="p129_h051"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>好<rt>す</rt></ruby>きだった</span></li>
+            <li class="point-item vocab" data-id="p129_h052"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>好<rt>す</rt></ruby>きじゃなかった</span></li>
+            <li class="point-item vocab" data-id="p129_h053"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>好<rt>す</rt></ruby>きではなかった</span></li>
             <li class="point-item vocab" data-id="p129_h054"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">（N）だ</span></li>
             <li class="point-item vocab" data-id="p129_h055"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">（N）だった</span></li>
             <li class="point-item vocab" data-id="p129_h056"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">（N）じゃなかった</span></li>
             <li class="point-item vocab" data-id="p129_h057"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">（N）ではなかった</span></li>
-            <li class="point-item sentence" data-id="p129_h058"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">昨日桂林のおばさんが来た。</span></li>
-            <li class="point-item sentence" data-id="p129_h059"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">先週バスケットボールをしなかった。</span></li>
-            <li class="point-item sentence" data-id="p129_h060"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">李さんの家に近かったが、去年別のところに引っ越した。</span></li>
-            <li class="point-item sentence" data-id="p129_h061"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">田中さんのふるさとは昔にぎやかだった。</span></li>
+            <li class="point-item sentence" data-id="p129_h058"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>昨日<rt>きのう</rt></ruby><ruby>桂林<rt>けいりん</rt></ruby>のおばさんが<ruby>来<rt>き</rt></ruby>た。</span></li>
+            <li class="point-item sentence" data-id="p129_h059"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>先週<rt>せんしゅう</rt></ruby>バスケットボールをしなかった。</span></li>
+            <li class="point-item sentence" data-id="p129_h060"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>李<rt>り</rt></ruby>さんの<ruby>家<rt>いえ</rt></ruby>に<ruby>近<rt>ちか</rt></ruby>かったが、<ruby>去年<rt>きょねん</rt></ruby><ruby>別<rt>べつ</rt></ruby>のところに<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>した。</span></li>
+            <li class="point-item sentence" data-id="p129_h061"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>田中<rt>たなか</rt></ruby>さんのふるさとは<ruby>昔<rt>むかし</rt></ruby>にぎやかだった。</span></li>
 
           </ul>
         </div>

@@ -443,6 +443,11 @@
         max-height: calc(100dvh - 130px);
       }
     }
+      /* Sidebar furigana ruby styling */
+    .item-text { line-height: 1.95; }
+    .item-text ruby { ruby-position: over; }
+    .item-text rt { font-size: 0.62em; color: #64748b; font-weight: 500; }
+    .point-item.active .item-text rt { color: #b91c1c; }
   </style>
 </head>
 <body>
@@ -904,15 +909,15 @@
         </div>
         <div class="sidebar-content">
           <ul class="point-list">
-            <li class="point-item vocab" data-id="p105_h000"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">発見</span></li>
-            <li class="point-item vocab" data-id="p105_h001"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">歴史</span></li>
+            <li class="point-item vocab" data-id="p105_h000"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>発見<rt>はっけん</rt></ruby></span></li>
+            <li class="point-item vocab" data-id="p105_h001"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>歴史<rt>れきし</rt></ruby></span></li>
             <li class="point-item vocab" data-id="p105_h002"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">すてき</span></li>
-            <li class="point-item sentence" data-id="p105_h003"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">わたしたちは世界各国の食習慣の違いを発見しました。</span></li>
-            <li class="point-item sentence" data-id="p105_h004"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">そして、漢字のおもしろいところと、歴史人物の偉大な功績を知りました。</span></li>
-            <li class="point-item sentence" data-id="p105_h005"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">すてきな漢字とすてきな歴史人物の物語に出会うことができました。</span></li>
-            <li class="point-item sentence" data-id="p105_h006"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">また、ほかの地域の食事の様子を知って、すてきな世界に出会いました。</span></li>
-            <li class="point-item sentence" data-id="p105_h007"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">歴史人物のすばらしい業績のほか、漢字も食事の習慣の違いも、歴史と深い関係があります。</span></li>
-            <li class="point-item sentence" data-id="p105_h008"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">本当に、歴史のことをたくさん勉強した一か月でした。</span></li>
+            <li class="point-item sentence" data-id="p105_h003"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">わたしたちは<ruby>世界<rt>せかい</rt></ruby><ruby>各国<rt>かっこく</rt></ruby>の<ruby>食<rt>しょく</rt></ruby><ruby>習慣<rt>しゅうかん</rt></ruby>の<ruby>違<rt>ちが</rt></ruby>いを<ruby>発見<rt>はっけん</rt></ruby>しました。</span></li>
+            <li class="point-item sentence" data-id="p105_h004"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">そして、<ruby>漢字<rt>かんじ</rt></ruby>のおもしろいところと、<ruby>歴史<rt>れきし</rt></ruby><ruby>人物<rt>じんぶつ</rt></ruby>の<ruby>偉大<rt>いだい</rt></ruby>な<ruby>功績<rt>こうせき</rt></ruby>を<ruby>知<rt>し</rt></ruby>りました。</span></li>
+            <li class="point-item sentence" data-id="p105_h005"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">すてきな<ruby>漢字<rt>かんじ</rt></ruby>とすてきな<ruby>歴史<rt>れきし</rt></ruby><ruby>人物<rt>じんぶつ</rt></ruby>の<ruby>物語<rt>ものがたり</rt></ruby>に<ruby>出会<rt>であ</rt></ruby>うことができました。</span></li>
+            <li class="point-item sentence" data-id="p105_h006"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">また、ほかの<ruby>地域<rt>ちいき</rt></ruby>の<ruby>食事<rt>しょくじ</rt></ruby>の<ruby>様子<rt>ようす</rt></ruby>を<ruby>知<rt>し</rt></ruby>って、すてきな<ruby>世界<rt>せかい</rt></ruby>に<ruby>出会<rt>であ</rt></ruby>いました。</span></li>
+            <li class="point-item sentence" data-id="p105_h007"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>歴史<rt>れきし</rt></ruby><ruby>人物<rt>じんぶつ</rt></ruby>のすばらしい<ruby>業績<rt>ぎょうせき</rt></ruby>のほか、<ruby>漢字<rt>かんじ</rt></ruby>も<ruby>食事<rt>しょくじ</rt></ruby>の<ruby>習慣<rt>しゅうかん</rt></ruby>の<ruby>違<rt>ちが</rt></ruby>いも、<ruby>歴史<rt>れきし</rt></ruby>と<ruby>深<rt>ふか</rt></ruby>い<ruby>関係<rt>かんけい</rt></ruby>があります。</span></li>
+            <li class="point-item sentence" data-id="p105_h008"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>本当<rt>ほんとう</rt></ruby>に、<ruby>歴史<rt>れきし</rt></ruby>のことをたくさん<ruby>勉強<rt>べんきょう</rt></ruby>した<ruby>一<rt>いっ</rt></ruby>か<ruby>月<rt>げつ</rt></ruby>でした。</span></li>
 
           </ul>
         </div>

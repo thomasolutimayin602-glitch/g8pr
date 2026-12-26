@@ -443,6 +443,11 @@
         max-height: calc(100dvh - 130px);
       }
     }
+      /* Sidebar furigana ruby styling */
+    .item-text { line-height: 1.95; }
+    .item-text ruby { ruby-position: over; }
+    .item-text rt { font-size: 0.62em; color: #64748b; font-weight: 500; }
+    .point-item.active .item-text rt { color: #b91c1c; }
   </style>
 </head>
 <body>
@@ -1169,33 +1174,33 @@
         </div>
         <div class="sidebar-content">
           <ul class="point-list">
-            <li class="point-item vocab" data-id="p095_h000"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">運ぶ</span></li>
-            <li class="point-item vocab" data-id="p095_h001"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">読む</span></li>
-            <li class="point-item vocab" data-id="p095_h002"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">閉まる</span></li>
-            <li class="point-item vocab" data-id="p095_h003"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">作る</span></li>
-            <li class="point-item vocab" data-id="p095_h004"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">分かる</span></li>
-            <li class="point-item vocab" data-id="p095_h005"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">聞き取る</span></li>
-            <li class="point-item sentence" data-id="p095_h006"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">四川料理です。</span></li>
+            <li class="point-item vocab" data-id="p095_h000"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>運<rt>はこ</rt></ruby>ぶ</span></li>
+            <li class="point-item vocab" data-id="p095_h001"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>読<rt>よ</rt></ruby>む</span></li>
+            <li class="point-item vocab" data-id="p095_h002"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>閉<rt>し</rt></ruby>まる</span></li>
+            <li class="point-item vocab" data-id="p095_h003"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>作<rt>つく</rt></ruby>る</span></li>
+            <li class="point-item vocab" data-id="p095_h004"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>分<rt>わ</rt></ruby>かる</span></li>
+            <li class="point-item vocab" data-id="p095_h005"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>聞<rt>き</rt></ruby>き<ruby>取<rt>と</rt></ruby>る</span></li>
+            <li class="point-item sentence" data-id="p095_h006"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>四川料理<rt>しせんりょうり</rt></ruby>です。</span></li>
             <li class="point-item sentence" data-id="p095_h007"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">とてもおいしいですよ。</span></li>
-            <li class="point-item sentence" data-id="p095_h008"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">食べてみてください。</span></li>
+            <li class="point-item sentence" data-id="p095_h008"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>食<rt>た</rt></ruby>べてみてください。</span></li>
             <li class="point-item sentence" data-id="p095_h009"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">はい、いただきます。</span></li>
-            <li class="point-item sentence" data-id="p095_h010"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">これは新しい歌ですよ。</span></li>
+            <li class="point-item sentence" data-id="p095_h010"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">これは<ruby>新<rt>あたら</rt></ruby>しい<ruby>歌<rt>うた</rt></ruby>ですよ。</span></li>
             <li class="point-item sentence" data-id="p095_h011"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">いいですね。</span></li>
-            <li class="point-item sentence" data-id="p095_h012"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">いっしょに聞きましょう。</span></li>
-            <li class="point-item sentence" data-id="p095_h013"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">焼き餃子の作り方は難しいですか。</span></li>
-            <li class="point-item sentence" data-id="p095_h014"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">ちょっと難しいです。</span></li>
-            <li class="point-item sentence" data-id="p095_h015"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">新しいパソコンはどうですか。</span></li>
-            <li class="point-item sentence" data-id="p095_h016"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">とても使いやすいです。</span></li>
-            <li class="point-item sentence" data-id="p095_h017"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">この文章はとても難しいですね。</span></li>
+            <li class="point-item sentence" data-id="p095_h012"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">いっしょに<ruby>聞<rt>き</rt></ruby>きましょう。</span></li>
+            <li class="point-item sentence" data-id="p095_h013"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>焼<rt>や</rt></ruby>き<ruby>餃子<rt>ぎょうざ</rt></ruby>の<ruby>作<rt>つく</rt></ruby>り<ruby>方<rt>かた</rt></ruby>は<ruby>難<rt>むずか</rt></ruby>しいですか。</span></li>
+            <li class="point-item sentence" data-id="p095_h014"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">ちょっと<ruby>難<rt>むずか</rt></ruby>しいです。</span></li>
+            <li class="point-item sentence" data-id="p095_h015"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>新<rt>あたら</rt></ruby>しいパソコンはどうですか。</span></li>
+            <li class="point-item sentence" data-id="p095_h016"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">とても<ruby>使<rt>つか</rt></ruby>いやすいです。</span></li>
+            <li class="point-item sentence" data-id="p095_h017"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">この<ruby>文章<rt>ぶんしょう</rt></ruby>はとても<ruby>難<rt>むずか</rt></ruby>しいですね。</span></li>
             <li class="point-item sentence" data-id="p095_h018"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">そうですか。</span></li>
-            <li class="point-item vocab" data-id="p095_h019"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">静かだ</span></li>
-            <li class="point-item vocab" data-id="p095_h020"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">大きい</span></li>
-            <li class="point-item vocab" data-id="p095_h021"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">冷たい</span></li>
-            <li class="point-item vocab" data-id="p095_h022"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">雑巾</span></li>
-            <li class="point-item vocab" data-id="p095_h023"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">明るい</span></li>
+            <li class="point-item vocab" data-id="p095_h019"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>静<rt>しず</rt></ruby>かだ</span></li>
+            <li class="point-item vocab" data-id="p095_h020"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>大<rt>おお</rt></ruby>きい</span></li>
+            <li class="point-item vocab" data-id="p095_h021"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>冷<rt>つめ</rt></ruby>たい</span></li>
+            <li class="point-item vocab" data-id="p095_h022"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>雑巾<rt>ぞうきん</rt></ruby></span></li>
+            <li class="point-item vocab" data-id="p095_h023"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>明<rt>あか</rt></ruby>るい</span></li>
             <li class="point-item vocab" data-id="p095_h024"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">きれいだ</span></li>
             <li class="point-item vocab" data-id="p095_h025"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">プレゼント</span></li>
-            <li class="point-item sentence" data-id="p095_h026"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">弟はいつもジュースを冷たくして飲みます。</span></li>
+            <li class="point-item sentence" data-id="p095_h026"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>弟<rt>おとうと</rt></ruby>はいつもジュースを<ruby>冷<rt>つめ</rt></ruby>たくして<ruby>飲<rt>の</rt></ruby>みます。</span></li>
 
           </ul>
         </div>

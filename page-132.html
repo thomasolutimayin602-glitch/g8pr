@@ -482,6 +482,11 @@
       from { transform: scale(1); }
       to { transform: scale(1.12); }
     }
+      /* Sidebar furigana ruby styling */
+    .item-text { line-height: 1.95; }
+    .item-text ruby { ruby-position: over; }
+    .item-text rt { font-size: 0.62em; color: #64748b; font-weight: 500; }
+    .point-item.active .item-text rt { color: #b91c1c; }
   </style>
 </head>
 <body>
@@ -1148,16 +1153,16 @@
         </div>
         <div class="sidebar-content">
           <ul class="point-list">
-            <li class="point-item sentence" data-id="p132_h000"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">ゆうべテレビを見ませんでした。</span></li>
-            <li class="point-item sentence" data-id="p132_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">ゆうべテレビを見なかった。</span></li>
-            <li class="point-item sentence" data-id="p132_h002"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">図書館に行って、本を借りました。</span></li>
-            <li class="point-item sentence" data-id="p132_h003"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">スーパーに行って、ジュースを買いました。</span></li>
-            <li class="point-item sentence" data-id="p132_h004"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">英語の勉強はしませんでした。</span></li>
-            <li class="point-item sentence" data-id="p132_h005"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">バスが来ませんでした。</span></li>
-            <li class="point-item sentence" data-id="p132_h006"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">王さんは新しい映画を見ましたか。</span></li>
-            <li class="point-item sentence" data-id="p132_h007"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">張さんはこれからどうしますか。</span></li>
-            <li class="point-item sentence" data-id="p132_h008"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">孫さんはどんなペンが好きですか。</span></li>
-            <li class="point-item sentence" data-id="p132_h009"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">原田さんはなぜ寝る前に音楽を聞くのが好きですか。</span></li>
+            <li class="point-item sentence" data-id="p132_h000"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">ゆうべテレビを<ruby>見<rt>み</rt></ruby>ませんでした。</span></li>
+            <li class="point-item sentence" data-id="p132_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">ゆうべテレビを<ruby>見<rt>み</rt></ruby>なかった。</span></li>
+            <li class="point-item sentence" data-id="p132_h002"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>図書館<rt>としょかん</rt></ruby>に<ruby>行<rt>い</rt></ruby>って、<ruby>本<rt>ほん</rt></ruby>を<ruby>借<rt>か</rt></ruby>りました。</span></li>
+            <li class="point-item sentence" data-id="p132_h003"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">スーパーに<ruby>行<rt>い</rt></ruby>って、ジュースを<ruby>買<rt>か</rt></ruby>いました。</span></li>
+            <li class="point-item sentence" data-id="p132_h004"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>英語<rt>えいご</rt></ruby>の<ruby>勉強<rt>べんきょう</rt></ruby>はしませんでした。</span></li>
+            <li class="point-item sentence" data-id="p132_h005"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">バスが<ruby>来<rt>き</rt></ruby>ませんでした。</span></li>
+            <li class="point-item sentence" data-id="p132_h006"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>王<rt>おう</rt></ruby>さんは<ruby>新<rt>あたら</rt></ruby>しい<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ましたか。</span></li>
+            <li class="point-item sentence" data-id="p132_h007"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>張<rt>ちょう</rt></ruby>さんはこれからどうしますか。</span></li>
+            <li class="point-item sentence" data-id="p132_h008"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>孫<rt>そん</rt></ruby>さんはどんなペンが<ruby>好<rt>す</rt></ruby>きですか。</span></li>
+            <li class="point-item sentence" data-id="p132_h009"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>原田<rt>はらだ</rt></ruby>さんはなぜ<ruby>寝<rt>ね</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に<ruby>音楽<rt>おんがく</rt></ruby>を<ruby>聞<rt>き</rt></ruby>くのが<ruby>好<rt>す</rt></ruby>きですか。</span></li>
 
           </ul>
         </div>

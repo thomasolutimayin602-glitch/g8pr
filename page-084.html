@@ -482,6 +482,11 @@
       from { transform: scale(1); }
       to { transform: scale(1.12); }
     }
+      /* Sidebar furigana ruby styling */
+    .item-text { line-height: 1.95; }
+    .item-text ruby { ruby-position: over; }
+    .item-text rt { font-size: 0.62em; color: #64748b; font-weight: 500; }
+    .point-item.active .item-text rt { color: #b91c1c; }
   </style>
 </head>
 <body>
@@ -1450,21 +1455,21 @@
         </div>
         <div class="sidebar-content">
           <ul class="point-list">
-            <li class="point-item sentence" data-id="p084_h000"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">うちへ帰ります</span></li>
-            <li class="point-item sentence" data-id="p084_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">すぐ手を洗います</span></li>
-            <li class="point-item sentence" data-id="p084_h002"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">うちへ帰ってから、すぐ手を洗います。</span></li>
-            <li class="point-item sentence" data-id="p084_h003"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">歯を磨きます</span></li>
-            <li class="point-item vocab" data-id="p084_h004"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">寝ます</span></li>
-            <li class="point-item sentence" data-id="p084_h005"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">陸さんは家に着きました</span></li>
-            <li class="point-item sentence" data-id="p084_h006"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">おじいさんの手伝いをしました</span></li>
-            <li class="point-item sentence" data-id="p084_h007"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">石さんは図書館で本を借りました</span></li>
-            <li class="point-item sentence" data-id="p084_h008"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">寮に帰りました</span></li>
-            <li class="point-item sentence" data-id="p084_h009"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">会議が終わりました</span></li>
-            <li class="point-item sentence" data-id="p084_h010"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">馬さんは学校の食堂で食事をしました</span></li>
-            <li class="point-item sentence" data-id="p084_h011"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">田中さんは毎朝ご飯を食べます</span></li>
-            <li class="point-item sentence" data-id="p084_h012"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">コーヒーを飲みます</span></li>
-            <li class="point-item sentence" data-id="p084_h013"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">あちらに着きます</span></li>
-            <li class="point-item sentence" data-id="p084_h014"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">地図を買います</span></li>
+            <li class="point-item sentence" data-id="p084_h000"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">うちへ<ruby>帰<rt>かえ</rt></ruby>ります</span></li>
+            <li class="point-item sentence" data-id="p084_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">すぐ<ruby>手<rt>て</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>います</span></li>
+            <li class="point-item sentence" data-id="p084_h002"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">うちへ<ruby>帰<rt>かえ</rt></ruby>ってから、すぐ<ruby>手<rt>て</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>います。</span></li>
+            <li class="point-item sentence" data-id="p084_h003"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>歯<rt>は</rt></ruby>を<ruby>磨<rt>みが</rt></ruby>きます</span></li>
+            <li class="point-item vocab" data-id="p084_h004"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>寝<rt>ね</rt></ruby>ます</span></li>
+            <li class="point-item sentence" data-id="p084_h005"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>陸<rt>りく</rt></ruby>さんは<ruby>家<rt>いえ</rt></ruby>に<ruby>着<rt>つ</rt></ruby>きました</span></li>
+            <li class="point-item sentence" data-id="p084_h006"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">おじいさんの<ruby>手伝<rt>てつだ</rt></ruby>いをしました</span></li>
+            <li class="point-item sentence" data-id="p084_h007"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>石<rt>せき</rt></ruby>さんは<ruby>図書館<rt>としょかん</rt></ruby>で<ruby>本<rt>ほん</rt></ruby>を<ruby>借<rt>か</rt></ruby>りました</span></li>
+            <li class="point-item sentence" data-id="p084_h008"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>寮<rt>りょう</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>りました</span></li>
+            <li class="point-item sentence" data-id="p084_h009"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>会議<rt>かいぎ</rt></ruby>が<ruby>終<rt>お</rt></ruby>わりました</span></li>
+            <li class="point-item sentence" data-id="p084_h010"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>馬<rt>ば</rt></ruby>さんは<ruby>学校<rt>がっこう</rt></ruby>の<ruby>食堂<rt>しょくどう</rt></ruby>で<ruby>食事<rt>しょくじ</rt></ruby>をしました</span></li>
+            <li class="point-item sentence" data-id="p084_h011"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>田中<rt>たなか</rt></ruby>さんは<ruby>毎朝<rt>まいあさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べます</span></li>
+            <li class="point-item sentence" data-id="p084_h012"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">コーヒーを<ruby>飲<rt>の</rt></ruby>みます</span></li>
+            <li class="point-item sentence" data-id="p084_h013"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">あちらに<ruby>着<rt>つ</rt></ruby>きます</span></li>
+            <li class="point-item sentence" data-id="p084_h014"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>地図<rt>ちず</rt></ruby>を<ruby>買<rt>か</rt></ruby>います</span></li>
 
           </ul>
         </div>

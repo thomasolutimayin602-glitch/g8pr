@@ -443,6 +443,11 @@
         max-height: calc(100dvh - 130px);
       }
     }
+      /* Sidebar furigana ruby styling */
+    .item-text { line-height: 1.95; }
+    .item-text ruby { ruby-position: over; }
+    .item-text rt { font-size: 0.62em; color: #64748b; font-weight: 500; }
+    .point-item.active .item-text rt { color: #b91c1c; }
   </style>
 </head>
 <body>
@@ -673,7 +678,7 @@
         <div class="sidebar-content">
           <ul class="point-list">
             <li class="point-item vocab" data-id="p139_h000"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">やりましょう</span></li>
-            <li class="point-item sentence" data-id="p139_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">公園や森など、緑が多くなった。</span></li>
+            <li class="point-item sentence" data-id="p139_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>公園<rt>こうえん</rt></ruby>や<ruby>森<rt>もり</rt></ruby>など、<ruby>緑<rt>みどり</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くなった。</span></li>
             <li class="point-item vocab" data-id="p139_h002"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">メモ</span></li>
 
           </ul>

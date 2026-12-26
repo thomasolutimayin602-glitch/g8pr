@@ -443,6 +443,11 @@
         max-height: calc(100dvh - 130px);
       }
     }
+      /* Sidebar furigana ruby styling */
+    .item-text { line-height: 1.95; }
+    .item-text ruby { ruby-position: over; }
+    .item-text rt { font-size: 0.62em; color: #64748b; font-weight: 500; }
+    .point-item.active .item-text rt { color: #b91c1c; }
   </style>
 </head>
 <body>
@@ -836,24 +841,24 @@
         <div class="sidebar-content">
           <ul class="point-list">
             <li class="point-item vocab" data-id="p025_h000"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">ステップ2</span></li>
-            <li class="point-item vocab" data-id="p025_h001"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">餃子</span></li>
-            <li class="point-item sentence" data-id="p025_h002"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">中国の代表的な食べ物の一つです。</span></li>
-            <li class="point-item sentence" data-id="p025_h003"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">歴史が長いです。</span></li>
-            <li class="point-item sentence" data-id="p025_h004"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">餃子の皮はよく小麦粉で作ります。</span></li>
-            <li class="point-item sentence" data-id="p025_h005"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">具は肉、野菜などの食材を細かく切って作ります。</span></li>
-            <li class="point-item sentence" data-id="p025_h006"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">水餃子や蒸し餃子、焼き餃子などの種類があります。</span></li>
-            <li class="point-item vocab" data-id="p025_h007"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">寿司</span></li>
-            <li class="point-item sentence" data-id="p025_h008"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">日本の代表的な食べ物の一つです。</span></li>
-            <li class="point-item sentence" data-id="p025_h009"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">主な食材はご飯、魚、のりなどです。</span></li>
-            <li class="point-item sentence" data-id="p025_h010"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">えびやいかなども多く使います。</span></li>
-            <li class="point-item sentence" data-id="p025_h011"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">握り寿司や巻き寿司、押し寿司などがあります。</span></li>
+            <li class="point-item vocab" data-id="p025_h001"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>餃子<rt>ぎょうざ</rt></ruby></span></li>
+            <li class="point-item sentence" data-id="p025_h002"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>中国<rt>ちゅうごく</rt></ruby>の<ruby>代表的<rt>だいひょうてき</rt></ruby>な<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つです。</span></li>
+            <li class="point-item sentence" data-id="p025_h003"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>歴史<rt>れきし</rt></ruby>が<ruby>長<rt>なが</rt></ruby>いです。</span></li>
+            <li class="point-item sentence" data-id="p025_h004"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>餃子<rt>ぎょうざ</rt></ruby>の<ruby>皮<rt>かわ</rt></ruby>はよく<ruby>小麦粉<rt>こむぎこ</rt></ruby>で<ruby>作<rt>つく</rt></ruby>ります。</span></li>
+            <li class="point-item sentence" data-id="p025_h005"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>具<rt>ぐ</rt></ruby>は<ruby>肉<rt>にく</rt></ruby>、<ruby>野菜<rt>やさい</rt></ruby>などの<ruby>食材<rt>しょくざい</rt></ruby>を<ruby>細<rt>こま</rt></ruby>かく<ruby>切<rt>き</rt></ruby>って<ruby>作<rt>つく</rt></ruby>ります。</span></li>
+            <li class="point-item sentence" data-id="p025_h006"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>水餃子<rt>すいぎょうざ</rt></ruby>や<ruby>蒸<rt>む</rt></ruby>し<ruby>餃子<rt>ぎょうざ</rt></ruby>、<ruby>焼<rt>や</rt></ruby>き<ruby>餃子<rt>ぎょうざ</rt></ruby>などの<ruby>種類<rt>しゅるい</rt></ruby>があります。</span></li>
+            <li class="point-item vocab" data-id="p025_h007"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>寿司<rt>すし</rt></ruby></span></li>
+            <li class="point-item sentence" data-id="p025_h008"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>日本<rt>にほん</rt></ruby>の<ruby>代表的<rt>だいひょうてき</rt></ruby>な<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つです。</span></li>
+            <li class="point-item sentence" data-id="p025_h009"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>主<rt>おも</rt></ruby>な<ruby>食材<rt>しょくざい</rt></ruby>はご<ruby>飯<rt>はん</rt></ruby>、<ruby>魚<rt>さかな</rt></ruby>、のりなどです。</span></li>
+            <li class="point-item sentence" data-id="p025_h010"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">えびやいかなども<ruby>多<rt>おお</rt></ruby>く<ruby>使<rt>つか</rt></ruby>います。</span></li>
+            <li class="point-item sentence" data-id="p025_h011"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>握<rt>にぎ</rt></ruby>り<ruby>寿司<rt>ずし</rt></ruby>や<ruby>巻<rt>ま</rt></ruby>き<ruby>寿司<rt>ずし</rt></ruby>、<ruby>押<rt>お</rt></ruby>し<ruby>寿司<rt>ずし</rt></ruby>などがあります。</span></li>
             <li class="point-item vocab" data-id="p025_h012"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">ピザ</span></li>
-            <li class="point-item sentence" data-id="p025_h013"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">イタリアの代表的な料理の一つです。</span></li>
-            <li class="point-item sentence" data-id="p025_h014"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">生地は小麦粉で作ります。</span></li>
-            <li class="point-item sentence" data-id="p025_h015"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">厚いのも、薄いのもあります。</span></li>
-            <li class="point-item sentence" data-id="p025_h016"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">それに肉、チーズ、野菜、果物などを載せます。</span></li>
-            <li class="point-item sentence" data-id="p025_h017"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">味はさまざまです。</span></li>
-            <li class="point-item sentence" data-id="p025_h018"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">甘いピザもあります。</span></li>
+            <li class="point-item sentence" data-id="p025_h013"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">イタリアの<ruby>代表的<rt>だいひょうてき</rt></ruby>な<ruby>料理<rt>りょうり</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つです。</span></li>
+            <li class="point-item sentence" data-id="p025_h014"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>生地<rt>きじ</rt></ruby>は<ruby>小麦粉<rt>こむぎこ</rt></ruby>で<ruby>作<rt>つく</rt></ruby>ります。</span></li>
+            <li class="point-item sentence" data-id="p025_h015"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>厚<rt>あつ</rt></ruby>いのも、<ruby>薄<rt>うす</rt></ruby>いのもあります。</span></li>
+            <li class="point-item sentence" data-id="p025_h016"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">それに<ruby>肉<rt>にく</rt></ruby>、チーズ、<ruby>野菜<rt>やさい</rt></ruby>、<ruby>果物<rt>くだもの</rt></ruby>などを<ruby>載<rt>の</rt></ruby>せます。</span></li>
+            <li class="point-item sentence" data-id="p025_h017"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>味<rt>あじ</rt></ruby>はさまざまです。</span></li>
+            <li class="point-item sentence" data-id="p025_h018"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>甘<rt>あま</rt></ruby>いピザもあります。</span></li>
 
           </ul>
         </div>

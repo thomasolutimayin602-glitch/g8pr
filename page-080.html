@@ -443,6 +443,11 @@
         max-height: calc(100dvh - 130px);
       }
     }
+      /* Sidebar furigana ruby styling */
+    .item-text { line-height: 1.95; }
+    .item-text ruby { ruby-position: over; }
+    .item-text rt { font-size: 0.62em; color: #64748b; font-weight: 500; }
+    .point-item.active .item-text rt { color: #b91c1c; }
   </style>
 </head>
 <body>
@@ -1194,26 +1199,26 @@
         <div class="sidebar-content">
           <ul class="point-list">
             <li class="point-item vocab" data-id="p080_h000"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">Vている</span></li>
-            <li class="point-item sentence" data-id="p080_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">わたしは写真を2枚持っています。</span></li>
-            <li class="point-item sentence" data-id="p080_h002"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">生徒たちは今授業を受けています。</span></li>
-            <li class="point-item sentence" data-id="p080_h003"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">母は今ご飯を作っています。</span></li>
-            <li class="point-item sentence" data-id="p080_h004"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">妹は今ジョギングをしています。</span></li>
-            <li class="point-item sentence" data-id="p080_h005"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">もしもし、千明さんのクラスメートの袁です。</span></li>
-            <li class="point-item sentence" data-id="p080_h006"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">千明さん、お願いできますか。</span></li>
-            <li class="point-item sentence" data-id="p080_h007"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">はい、千明は今、晩ご飯を食べています。</span></li>
-            <li class="point-item sentence" data-id="p080_h008"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">すぐに代わります。</span></li>
-            <li class="point-item sentence" data-id="p080_h009"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">ちょっと待ってください。</span></li>
-            <li class="point-item sentence" data-id="p080_h010"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">鈴木さん、今何をしていますか。</span></li>
-            <li class="point-item sentence" data-id="p080_h011"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">千羽鶴を折っています。</span></li>
-            <li class="point-item sentence" data-id="p080_h012"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">週末祖母の見舞いに行きます。</span></li>
+            <li class="point-item sentence" data-id="p080_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">わたしは<ruby>写真<rt>しゃしん</rt></ruby>を2<ruby>枚<rt>まい</rt></ruby><ruby>持<rt>も</rt></ruby>っています。</span></li>
+            <li class="point-item sentence" data-id="p080_h002"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>生徒<rt>せいと</rt></ruby>たちは<ruby>今<rt>いま</rt></ruby><ruby>授業<rt>じゅぎょう</rt></ruby>を<ruby>受<rt>う</rt></ruby>けています。</span></li>
+            <li class="point-item sentence" data-id="p080_h003"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>母<rt>はは</rt></ruby>は<ruby>今<rt>いま</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>っています。</span></li>
+            <li class="point-item sentence" data-id="p080_h004"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>妹<rt>いもうと</rt></ruby>は<ruby>今<rt>いま</rt></ruby>ジョギングをしています。</span></li>
+            <li class="point-item sentence" data-id="p080_h005"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">もしもし、<ruby>千明<rt>ちあき</rt></ruby>さんのクラスメートの<ruby>袁<rt>えん</rt></ruby>です。</span></li>
+            <li class="point-item sentence" data-id="p080_h006"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>千明<rt>ちあき</rt></ruby>さん、お<ruby>願<rt>ねが</rt></ruby>いできますか。</span></li>
+            <li class="point-item sentence" data-id="p080_h007"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">はい、<ruby>千明<rt>ちあき</rt></ruby>は<ruby>今<rt>いま</rt></ruby>、<ruby>晩<rt>ばん</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べています。</span></li>
+            <li class="point-item sentence" data-id="p080_h008"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">すぐに<ruby>代<rt>か</rt></ruby>わります。</span></li>
+            <li class="point-item sentence" data-id="p080_h009"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">ちょっと<ruby>待<rt>ま</rt></ruby>ってください。</span></li>
+            <li class="point-item sentence" data-id="p080_h010"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>鈴木<rt>すずき</rt></ruby>さん、<ruby>今<rt>いま</rt></ruby><ruby>何<rt>なに</rt></ruby>をしていますか。</span></li>
+            <li class="point-item sentence" data-id="p080_h011"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>千羽鶴<rt>せんばづる</rt></ruby>を<ruby>折<rt>お</rt></ruby>っています。</span></li>
+            <li class="point-item sentence" data-id="p080_h012"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>週末<rt>しゅうまつ</rt></ruby><ruby>祖母<rt>そぼ</rt></ruby>の<ruby>見舞<rt>みま</rt></ruby>いに<ruby>行<rt>い</rt></ruby>きます。</span></li>
             <li class="point-item vocab" data-id="p080_h013"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">Vて・Aて</span></li>
-            <li class="point-item sentence" data-id="p080_h014"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">この字の書き方は今と違って、読むことができませんね。</span></li>
-            <li class="point-item sentence" data-id="p080_h015"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">張さんは風邪を引いて学校を休みました。</span></li>
-            <li class="point-item sentence" data-id="p080_h016"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">今日は暑くて何もしたくありません。</span></li>
-            <li class="point-item sentence" data-id="p080_h017"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">李さんはうれしくて飛び上がりました。</span></li>
-            <li class="point-item sentence" data-id="p080_h018"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">孫さんの字がきれいで読みやすいです。</span></li>
+            <li class="point-item sentence" data-id="p080_h014"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">この<ruby>字<rt>じ</rt></ruby>の<ruby>書<rt>か</rt></ruby>き<ruby>方<rt>かた</rt></ruby>は<ruby>今<rt>いま</rt></ruby>と<ruby>違<rt>ちが</rt></ruby>って、<ruby>読<rt>よ</rt></ruby>むことができませんね。</span></li>
+            <li class="point-item sentence" data-id="p080_h015"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>張<rt>ちょう</rt></ruby>さんは<ruby>風邪<rt>かぜ</rt></ruby>を<ruby>引<rt>ひ</rt></ruby>いて<ruby>学校<rt>がっこう</rt></ruby>を<ruby>休<rt>やす</rt></ruby>みました。</span></li>
+            <li class="point-item sentence" data-id="p080_h016"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>今日<rt>きょう</rt></ruby>は<ruby>暑<rt>あつ</rt></ruby>くて<ruby>何<rt>なに</rt></ruby>もしたくありません。</span></li>
+            <li class="point-item sentence" data-id="p080_h017"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>李<rt>り</rt></ruby>さんはうれしくて<ruby>飛<rt>と</rt></ruby>び<ruby>上<rt>あ</rt></ruby>がりました。</span></li>
+            <li class="point-item sentence" data-id="p080_h018"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>孫<rt>そん</rt></ruby>さんの<ruby>字<rt>じ</rt></ruby>がきれいで<ruby>読<rt>よ</rt></ruby>みやすいです。</span></li>
             <li class="point-item vocab" data-id="p080_h019"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">Sが</span></li>
-            <li class="point-item sentence" data-id="p080_h020"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">そして、右の写真は植物の写真ですが、どんな状態ですか。</span></li>
+            <li class="point-item sentence" data-id="p080_h020"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">そして、<ruby>右<rt>みぎ</rt></ruby>の<ruby>写真<rt>しゃしん</rt></ruby>は<ruby>植物<rt>しょくぶつ</rt></ruby>の<ruby>写真<rt>しゃしん</rt></ruby>ですが、どんな<ruby>状態<rt>じょうたい</rt></ruby>ですか。</span></li>
 
           </ul>
         </div>

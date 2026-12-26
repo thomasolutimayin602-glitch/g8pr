@@ -443,6 +443,11 @@
         max-height: calc(100dvh - 130px);
       }
     }
+      /* Sidebar furigana ruby styling */
+    .item-text { line-height: 1.95; }
+    .item-text ruby { ruby-position: over; }
+    .item-text rt { font-size: 0.62em; color: #64748b; font-weight: 500; }
+    .point-item.active .item-text rt { color: #b91c1c; }
   </style>
 </head>
 <body>
@@ -640,7 +645,7 @@
         <div class="sidebar-content">
           <ul class="point-list">
             <li class="point-item vocab" data-id="p160_h000"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">やりましょう</span></li>
-            <li class="point-item sentence" data-id="p160_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">ほかの人と同じタオルを使わない。</span></li>
+            <li class="point-item sentence" data-id="p160_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">ほかの<ruby>人<rt>ひと</rt></ruby>と<ruby>同<rt>おな</rt></ruby>じタオルを<ruby>使<rt>つか</rt></ruby>わない。</span></li>
 
           </ul>
         </div>

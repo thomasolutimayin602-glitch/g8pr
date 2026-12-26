@@ -443,6 +443,11 @@
         max-height: calc(100dvh - 130px);
       }
     }
+      /* Sidebar furigana ruby styling */
+    .item-text { line-height: 1.95; }
+    .item-text ruby { ruby-position: over; }
+    .item-text rt { font-size: 0.62em; color: #64748b; font-weight: 500; }
+    .point-item.active .item-text rt { color: #b91c1c; }
   </style>
 </head>
 <body>
@@ -1281,35 +1286,35 @@
         </div>
         <div class="sidebar-content">
           <ul class="point-list">
-            <li class="point-item vocab" data-id="p231_h000"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しゅうり①[修理]</span></li>
-            <li class="point-item vocab" data-id="p231_h001"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しゅっちょう⓪[出張]</span></li>
-            <li class="point-item vocab" data-id="p231_h002"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">じゅみょう⓪[寿命]</span></li>
-            <li class="point-item vocab" data-id="p231_h003"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しゅるい①[種類]</span></li>
-            <li class="point-item vocab" data-id="p231_h004"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">じゅんばん⓪[順番]</span></li>
-            <li class="point-item vocab" data-id="p231_h005"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しょう①[省]</span></li>
-            <li class="point-item vocab" data-id="p231_h006"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しょうかき③[消火器]</span></li>
-            <li class="point-item vocab" data-id="p231_h007"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しょうがっこう③[小学校]</span></li>
-            <li class="point-item vocab" data-id="p231_h008"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しょうけいもじ⑤[象形文字]</span></li>
-            <li class="point-item vocab" data-id="p231_h009"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しょうじょう③[賞状]</span></li>
-            <li class="point-item vocab" data-id="p231_h010"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">じょうず③[上手]</span></li>
-            <li class="point-item vocab" data-id="p231_h011"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">じょうたい⓪[状態]</span></li>
-            <li class="point-item vocab" data-id="p231_h012"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しょうちょう⓪[象徴]</span></li>
-            <li class="point-item vocab" data-id="p231_h013"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しょうどく⓪[消毒]</span></li>
-            <li class="point-item vocab" data-id="p231_h014"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しょうぼう⓪[消防]</span></li>
-            <li class="point-item vocab" data-id="p231_h015"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">じょうほう⓪[情報]</span></li>
-            <li class="point-item vocab" data-id="p231_h016"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しょうめいしょ⓪[証明書]</span></li>
-            <li class="point-item vocab" data-id="p231_h017"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しょうゆ⓪[醤油]</span></li>
-            <li class="point-item vocab" data-id="p231_h018"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しょうらい①[将来]</span></li>
-            <li class="point-item vocab" data-id="p231_h019"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しょくしゅうかん③[食習慣]</span></li>
-            <li class="point-item vocab" data-id="p231_h020"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しょくぶつ②[植物]</span></li>
-            <li class="point-item vocab" data-id="p231_h021"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しょっき⓪[食器]</span></li>
-            <li class="point-item vocab" data-id="p231_h022"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しらせ⓪[知らせ]</span></li>
-            <li class="point-item vocab" data-id="p231_h023"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しらべる③[調べる]</span></li>
+            <li class="point-item vocab" data-id="p231_h000"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しゅうり①[<ruby>修理<rt>しゅうり</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p231_h001"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しゅっちょう⓪[<ruby>出張<rt>しゅっちょう</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p231_h002"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">じゅみょう⓪[<ruby>寿命<rt>じゅみょう</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p231_h003"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しゅるい①[<ruby>種類<rt>しゅるい</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p231_h004"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">じゅんばん⓪[<ruby>順番<rt>じゅんばん</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p231_h005"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しょう①[<ruby>省<rt>しょう</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p231_h006"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しょうかき③[<ruby>消火器<rt>しょうかき</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p231_h007"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しょうがっこう③[<ruby>小学校<rt>しょうがっこう</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p231_h008"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しょうけいもじ⑤[<ruby>象形文字<rt>しょうけいもじ</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p231_h009"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しょうじょう③[<ruby>賞状<rt>しょうじょう</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p231_h010"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">じょうず③[<ruby>上手<rt>じょうず</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p231_h011"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">じょうたい⓪[<ruby>状態<rt>じょうたい</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p231_h012"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しょうちょう⓪[<ruby>象徴<rt>しょうちょう</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p231_h013"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しょうどく⓪[<ruby>消毒<rt>しょうどく</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p231_h014"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しょうぼう⓪[<ruby>消防<rt>しょうぼう</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p231_h015"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">じょうほう⓪[<ruby>情報<rt>じょうほう</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p231_h016"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しょうめいしょ⓪[<ruby>証明書<rt>しょうめいしょ</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p231_h017"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しょうゆ⓪[<ruby>醤油<rt>しょうゆ</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p231_h018"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しょうらい①[<ruby>将来<rt>しょうらい</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p231_h019"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しょくしゅうかん③[<ruby>食習慣<rt>しょくしゅうかん</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p231_h020"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しょくぶつ②[<ruby>植物<rt>しょくぶつ</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p231_h021"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しょっき⓪[<ruby>食器<rt>しょっき</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p231_h022"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しらせ⓪[<ruby>知<rt>し</rt></ruby>らせ]</span></li>
+            <li class="point-item vocab" data-id="p231_h023"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しらべる③[<ruby>調<rt>しら</rt></ruby>べる]</span></li>
             <li class="point-item vocab" data-id="p231_h024"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">シリーズ①</span></li>
-            <li class="point-item vocab" data-id="p231_h025"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しりょう①[資料]</span></li>
-            <li class="point-item vocab" data-id="p231_h026"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しりょうかん②[資料館]</span></li>
-            <li class="point-item vocab" data-id="p231_h027"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しる⓪[知る]</span></li>
-            <li class="point-item vocab" data-id="p231_h028"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しろい②[白い]</span></li>
+            <li class="point-item vocab" data-id="p231_h025"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しりょう①[<ruby>資料<rt>しりょう</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p231_h026"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しりょうかん②[<ruby>資料館<rt>しりょうかん</rt></ruby>]</span></li>
+            <li class="point-item vocab" data-id="p231_h027"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しる⓪[<ruby>知<rt>し</rt></ruby>る]</span></li>
+            <li class="point-item vocab" data-id="p231_h028"><span class="badge badge-vocab">词汇</span><span class="audio-badge source">原声</span><span class="item-text">しろい②[<ruby>白<rt>しろ</rt></ruby>い]</span></li>
 
           </ul>
         </div>

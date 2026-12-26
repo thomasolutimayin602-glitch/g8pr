@@ -443,6 +443,11 @@
         max-height: calc(100dvh - 130px);
       }
     }
+      /* Sidebar furigana ruby styling */
+    .item-text { line-height: 1.95; }
+    .item-text ruby { ruby-position: over; }
+    .item-text rt { font-size: 0.62em; color: #64748b; font-weight: 500; }
+    .point-item.active .item-text rt { color: #b91c1c; }
   </style>
 </head>
 <body>
@@ -766,20 +771,20 @@
         </div>
         <div class="sidebar-content">
           <ul class="point-list">
-            <li class="point-item sentence" data-id="p172_h000"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">新鮮な牛乳、ヨーグルト、チーズなどの乳製品</span></li>
-            <li class="point-item sentence" data-id="p172_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">卵及びその製品</span></li>
-            <li class="point-item sentence" data-id="p172_h002"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">二、植物及びその製品</span></li>
-            <li class="point-item sentence" data-id="p172_h003"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">新鮮な果物や野菜など</span></li>
-            <li class="point-item sentence" data-id="p172_h004"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">種や苗など</span></li>
-            <li class="point-item sentence" data-id="p172_h005"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">外来生物は何ですか。</span></li>
-            <li class="point-item sentence" data-id="p172_h006"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">自分の言葉で説明しましょう。</span></li>
-            <li class="point-item sentence" data-id="p172_h007"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">外来生物は何に悪い影響を与えますか。</span></li>
-            <li class="point-item sentence" data-id="p172_h008"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">まとめて書きましょう。</span></li>
-            <li class="point-item sentence" data-id="p172_h009"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">持ち込むことができるものに「○」、できないものに「×」を（）に付けましょう。</span></li>
-            <li class="point-item vocab" data-id="p172_h010"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">必要な証明書を持っている犬</span></li>
-            <li class="point-item vocab" data-id="p172_h011"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">新鮮なバナナ</span></li>
-            <li class="point-item vocab" data-id="p172_h012"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">好きな花の種</span></li>
-            <li class="point-item vocab" data-id="p172_h013"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">牛肉が入っているハンバーガー</span></li>
+            <li class="point-item sentence" data-id="p172_h000"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>新鮮<rt>しんせん</rt></ruby>な<ruby>牛乳<rt>ぎゅうにゅう</rt></ruby>、ヨーグルト、チーズなどの<ruby>乳製品<rt>にゅうせいひん</rt></ruby></span></li>
+            <li class="point-item sentence" data-id="p172_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>卵<rt>たまご</rt></ruby><ruby>及<rt>およ</rt></ruby>びその<ruby>製品<rt>せいひん</rt></ruby></span></li>
+            <li class="point-item sentence" data-id="p172_h002"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>二<rt>に</rt></ruby>、<ruby>植物<rt>しょくぶつ</rt></ruby><ruby>及<rt>およ</rt></ruby>びその<ruby>製品<rt>せいひん</rt></ruby></span></li>
+            <li class="point-item sentence" data-id="p172_h003"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>新鮮<rt>しんせん</rt></ruby>な<ruby>果物<rt>くだもの</rt></ruby>や<ruby>野菜<rt>やさい</rt></ruby>など</span></li>
+            <li class="point-item sentence" data-id="p172_h004"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>種<rt>たね</rt></ruby>や<ruby>苗<rt>なえ</rt></ruby>など</span></li>
+            <li class="point-item sentence" data-id="p172_h005"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>外来<rt>がいらい</rt></ruby><ruby>生物<rt>せいぶつ</rt></ruby>は<ruby>何<rt>なん</rt></ruby>ですか。</span></li>
+            <li class="point-item sentence" data-id="p172_h006"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>自分<rt>じぶん</rt></ruby>の<ruby>言葉<rt>ことば</rt></ruby>で<ruby>説明<rt>せつめい</rt></ruby>しましょう。</span></li>
+            <li class="point-item sentence" data-id="p172_h007"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>外来<rt>がいらい</rt></ruby><ruby>生物<rt>せいぶつ</rt></ruby>は<ruby>何<rt>なに</rt></ruby>に<ruby>悪<rt>わる</rt></ruby>い<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>与<rt>あた</rt></ruby>えますか。</span></li>
+            <li class="point-item sentence" data-id="p172_h008"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">まとめて<ruby>書<rt>か</rt></ruby>きましょう。</span></li>
+            <li class="point-item sentence" data-id="p172_h009"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>持<rt>も</rt></ruby>ち<ruby>込<rt>こ</rt></ruby>むことができるものに「○」、できないものに「×」を（）に<ruby>付<rt>つ</rt></ruby>けましょう。</span></li>
+            <li class="point-item vocab" data-id="p172_h010"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>必要<rt>ひつよう</rt></ruby>な<ruby>証明書<rt>しょうめいしょ</rt></ruby>を<ruby>持<rt>も</rt></ruby>っている<ruby>犬<rt>いぬ</rt></ruby></span></li>
+            <li class="point-item vocab" data-id="p172_h011"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>新鮮<rt>しんせん</rt></ruby>なバナナ</span></li>
+            <li class="point-item vocab" data-id="p172_h012"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>好<rt>す</rt></ruby>きな<ruby>花<rt>はな</rt></ruby>の<ruby>種<rt>たね</rt></ruby></span></li>
+            <li class="point-item vocab" data-id="p172_h013"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>牛肉<rt>ぎゅうにく</rt></ruby>が<ruby>入<rt>はい</rt></ruby>っているハンバーガー</span></li>
 
           </ul>
         </div>

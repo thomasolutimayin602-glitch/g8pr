@@ -443,6 +443,11 @@
         max-height: calc(100dvh - 130px);
       }
     }
+      /* Sidebar furigana ruby styling */
+    .item-text { line-height: 1.95; }
+    .item-text ruby { ruby-position: over; }
+    .item-text rt { font-size: 0.62em; color: #64748b; font-weight: 500; }
+    .point-item.active .item-text rt { color: #b91c1c; }
   </style>
 </head>
 <body>
@@ -738,24 +743,24 @@
         </div>
         <div class="sidebar-content">
           <ul class="point-list">
-            <li class="point-item sentence" data-id="p012_h000"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">は大変でした。</span></li>
-            <li class="point-item sentence" data-id="p012_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">でも、腕を磨くことができました。</span></li>
+            <li class="point-item sentence" data-id="p012_h000"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">は<ruby>大変<rt>たいへん</rt></ruby>でした。</span></li>
+            <li class="point-item sentence" data-id="p012_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">でも、<ruby>腕<rt>うで</rt></ruby>を<ruby>磨<rt>みが</rt></ruby>くことができました。</span></li>
             <li class="point-item sentence" data-id="p012_h002"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">うれしかったです。</span></li>
-            <li class="point-item sentence" data-id="p012_h003"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">とても楽しい夏休みでした。</span></li>
-            <li class="point-item sentence" data-id="p012_h004"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">張さんは夏休みに何をしましたか。</span></li>
-            <li class="point-item sentence" data-id="p012_h005"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">何を感じましたか。</span></li>
-            <li class="point-item sentence" data-id="p012_h006"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">まとめて書きましょう。</span></li>
-            <li class="point-item vocab" data-id="p012_h007"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">張文浩</span></li>
-            <li class="point-item sentence" data-id="p012_h008"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">何をしましたか。</span></li>
-            <li class="point-item sentence" data-id="p012_h009"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">何を感じましたか。</span></li>
-            <li class="point-item sentence" data-id="p012_h010"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">高橋さんは夏休みに何をしましたか。</span></li>
-            <li class="point-item sentence" data-id="p012_h011"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">何を感じましたか。</span></li>
-            <li class="point-item sentence" data-id="p012_h012"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">まとめて書きましょう。</span></li>
-            <li class="point-item vocab" data-id="p012_h013"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text">高橋宏</span></li>
-            <li class="point-item sentence" data-id="p012_h014"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">何をしましたか。</span></li>
-            <li class="point-item sentence" data-id="p012_h015"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">何を感じましたか。</span></li>
-            <li class="point-item sentence" data-id="p012_h016"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">張さんと高橋さんの夏休みの生活にはどんな共通点がありますか。</span></li>
-            <li class="point-item sentence" data-id="p012_h017"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">自分の言葉で話しましょう。</span></li>
+            <li class="point-item sentence" data-id="p012_h003"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">とても<ruby>楽<rt>たの</rt></ruby>しい<ruby>夏休<rt>なつやす</rt></ruby>みでした。</span></li>
+            <li class="point-item sentence" data-id="p012_h004"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>張<rt>ちょう</rt></ruby>さんは<ruby>夏休<rt>なつやす</rt></ruby>みに<ruby>何<rt>なに</rt></ruby>をしましたか。</span></li>
+            <li class="point-item sentence" data-id="p012_h005"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>何<rt>なに</rt></ruby>を<ruby>感<rt>かん</rt></ruby>じましたか。</span></li>
+            <li class="point-item sentence" data-id="p012_h006"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">まとめて<ruby>書<rt>か</rt></ruby>きましょう。</span></li>
+            <li class="point-item vocab" data-id="p012_h007"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>張文浩<rt>ちょうぶんこう</rt></ruby></span></li>
+            <li class="point-item sentence" data-id="p012_h008"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>何<rt>なに</rt></ruby>をしましたか。</span></li>
+            <li class="point-item sentence" data-id="p012_h009"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>何<rt>なに</rt></ruby>を<ruby>感<rt>かん</rt></ruby>じましたか。</span></li>
+            <li class="point-item sentence" data-id="p012_h010"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>高橋<rt>たかはし</rt></ruby>さんは<ruby>夏休<rt>なつやす</rt></ruby>みに<ruby>何<rt>なに</rt></ruby>をしましたか。</span></li>
+            <li class="point-item sentence" data-id="p012_h011"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>何<rt>なに</rt></ruby>を<ruby>感<rt>かん</rt></ruby>じましたか。</span></li>
+            <li class="point-item sentence" data-id="p012_h012"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text">まとめて<ruby>書<rt>か</rt></ruby>きましょう。</span></li>
+            <li class="point-item vocab" data-id="p012_h013"><span class="badge badge-vocab">词汇</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>高橋<rt>たかはし</rt></ruby><ruby>宏<rt>ひろし</rt></ruby></span></li>
+            <li class="point-item sentence" data-id="p012_h014"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>何<rt>なに</rt></ruby>をしましたか。</span></li>
+            <li class="point-item sentence" data-id="p012_h015"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>何<rt>なに</rt></ruby>を<ruby>感<rt>かん</rt></ruby>じましたか。</span></li>
+            <li class="point-item sentence" data-id="p012_h016"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>張<rt>ちょう</rt></ruby>さんと<ruby>高橋<rt>たかはし</rt></ruby>さんの<ruby>夏休<rt>なつやす</rt></ruby>みの<ruby>生活<rt>せいかつ</rt></ruby>にはどんな<ruby>共通点<rt>きょうつうてん</rt></ruby>がありますか。</span></li>
+            <li class="point-item sentence" data-id="p012_h017"><span class="badge badge-sentence">整句</span><span class="audio-badge synth">合成</span><span class="item-text"><ruby>自分<rt>じぶん</rt></ruby>の<ruby>言葉<rt>ことば</rt></ruby>で<ruby>話<rt>はな</rt></ruby>しましょう。</span></li>
 
 
 

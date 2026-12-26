@@ -443,6 +443,11 @@
         max-height: calc(100dvh - 130px);
       }
     }
+      /* Sidebar furigana ruby styling */
+    .item-text { line-height: 1.95; }
+    .item-text ruby { ruby-position: over; }
+    .item-text rt { font-size: 0.62em; color: #64748b; font-weight: 500; }
+    .point-item.active .item-text rt { color: #b91c1c; }
   </style>
 </head>
 <body>
@@ -972,17 +977,17 @@
         </div>
         <div class="sidebar-content">
           <ul class="point-list">
-            <li class="point-item sentence" data-id="p256_h000"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">特に魚が新鮮でおいしかったです。</span></li>
-            <li class="point-item sentence" data-id="p256_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">午後、家庭科教室で餃子など、世界の食べ物の講座があります。</span></li>
-            <li class="point-item sentence" data-id="p256_h002"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">いたる所に環境保護のポスターが張ってあります。</span></li>
-            <li class="point-item sentence" data-id="p256_h003"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">わたしは写真を2枚持っています。</span></li>
-            <li class="point-item sentence" data-id="p256_h004"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">きれいな建物がたくさん並んでいますね。</span></li>
-            <li class="point-item sentence" data-id="p256_h005"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">わたしはほとんど毎日マスクを着けています。</span></li>
-            <li class="point-item sentence" data-id="p256_h006"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">「生」の字は生まれてから、形が何度も変わりました。</span></li>
-            <li class="point-item sentence" data-id="p256_h007"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">みなさん、この写真を見てください。</span></li>
-            <li class="point-item sentence" data-id="p256_h008"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">もともと中国にいなかった生き物が、人間の活動に伴って中国に入ってきて、外来生物になります。</span></li>
-            <li class="point-item sentence" data-id="p256_h009"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">しかし、人口の増加などに従って、人類と自然環境のバランスが崩れてしまいました。</span></li>
-            <li class="point-item sentence" data-id="p256_h010"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">新鮮な果物も食べたでしょう。</span></li>
+            <li class="point-item sentence" data-id="p256_h000"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>特<rt>とく</rt></ruby>に<ruby>魚<rt>さかな</rt></ruby>が<ruby>新鮮<rt>しんせん</rt></ruby>でおいしかったです。</span></li>
+            <li class="point-item sentence" data-id="p256_h001"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>午後<rt>ごご</rt></ruby>、<ruby>家庭科<rt>かていか</rt></ruby><ruby>教室<rt>きょうしつ</rt></ruby>で<ruby>餃子<rt>ぎょうざ</rt></ruby>など、<ruby>世界<rt>せかい</rt></ruby>の<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>の<ruby>講座<rt>こうざ</rt></ruby>があります。</span></li>
+            <li class="point-item sentence" data-id="p256_h002"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">いたる<ruby>所<rt>ところ</rt></ruby>に<ruby>環境<rt>かんきょう</rt></ruby><ruby>保護<rt>ほご</rt></ruby>のポスターが<ruby>張<rt>は</rt></ruby>ってあります。</span></li>
+            <li class="point-item sentence" data-id="p256_h003"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">わたしは<ruby>写真<rt>しゃしん</rt></ruby>を2<ruby>枚<rt>まい</rt></ruby><ruby>持<rt>も</rt></ruby>っています。</span></li>
+            <li class="point-item sentence" data-id="p256_h004"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">きれいな<ruby>建物<rt>たてもの</rt></ruby>がたくさん<ruby>並<rt>なら</rt></ruby>んでいますね。</span></li>
+            <li class="point-item sentence" data-id="p256_h005"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">わたしはほとんど<ruby>毎日<rt>まいにち</rt></ruby>マスクを<ruby>着<rt>つ</rt></ruby>けています。</span></li>
+            <li class="point-item sentence" data-id="p256_h006"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">「<ruby>生<rt>せい</rt></ruby>」の<ruby>字<rt>じ</rt></ruby>は<ruby>生<rt>う</rt></ruby>まれてから、<ruby>形<rt>かたち</rt></ruby>が<ruby>何度<rt>なんど</rt></ruby>も<ruby>変<rt>か</rt></ruby>わりました。</span></li>
+            <li class="point-item sentence" data-id="p256_h007"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">みなさん、この<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>見<rt>み</rt></ruby>てください。</span></li>
+            <li class="point-item sentence" data-id="p256_h008"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">もともと<ruby>中国<rt>ちゅうごく</rt></ruby>にいなかった<ruby>生<rt>い</rt></ruby>き<ruby>物<rt>もの</rt></ruby>が、<ruby>人間<rt>にんげん</rt></ruby>の<ruby>活動<rt>かつどう</rt></ruby>に<ruby>伴<rt>ともな</rt></ruby>って<ruby>中国<rt>ちゅうごく</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ってきて、<ruby>外来<rt>がいらい</rt></ruby><ruby>生物<rt>せいぶつ</rt></ruby>になります。</span></li>
+            <li class="point-item sentence" data-id="p256_h009"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text">しかし、<ruby>人口<rt>じんこう</rt></ruby>の<ruby>増加<rt>ぞうか</rt></ruby>などに<ruby>従<rt>したが</rt></ruby>って、<ruby>人類<rt>じんるい</rt></ruby>と<ruby>自然<rt>しぜん</rt></ruby><ruby>環境<rt>かんきょう</rt></ruby>のバランスが<ruby>崩<rt>くず</rt></ruby>れてしまいました。</span></li>
+            <li class="point-item sentence" data-id="p256_h010"><span class="badge badge-sentence">整句</span><span class="audio-badge source">原声</span><span class="item-text"><ruby>新鮮<rt>しんせん</rt></ruby>な<ruby>果物<rt>くだもの</rt></ruby>も<ruby>食<rt>た</rt></ruby>べたでしょう。</span></li>
 
           </ul>
         </div>
